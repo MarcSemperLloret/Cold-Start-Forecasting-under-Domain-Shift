@@ -4,7 +4,7 @@ Minimal reproducible code for the manuscript:
 
 **Cold-Start Forecasting under Domain Shift: Reliability-Gated Metadata Graphs and Local Calibration**
 
-The repository contains the experiment code, frozen split files, aggregate result tables, figure-generation scripts, and LaTeX manuscript sources. Raw BDG2 and IDEAL data are not redistributed.
+The repository contains the experiment code, frozen split files, aggregate result tables, and figure-generation scripts. Raw BDG2 and IDEAL data are not redistributed.
 
 ## Repository Layout
 
@@ -17,8 +17,6 @@ The repository contains the experiment code, frozen split files, aggregate resul
 - `results/splits/`: frozen train/validation/test split IDs.
 - `results/tables/`: aggregate tables used by the manuscript.
 - `results/figures/`: publication figures.
-- `paper_latex/`: LaTeX manuscript.
-
 ## Data
 
 Download the raw datasets from their official maintainers:
@@ -51,17 +49,6 @@ python src/analysis/generate_figures.py
 ```
 
 The reported manuscript tables are generated from saved per-building predictions and aggregate tables rather than manually edited. The frozen splits and aggregate tables included here allow inspection of the reported results without redistributing raw target series.
-
-## Manuscript
-
-Compile from `paper_latex/`:
-
-```bash
-pdflatex -interaction=nonstopmode main.tex
-bibtex main
-pdflatex -interaction=nonstopmode main.tex
-pdflatex -interaction=nonstopmode main.tex
-```
 
 ## Code Availability
 

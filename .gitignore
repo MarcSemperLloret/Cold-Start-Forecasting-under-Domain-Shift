@@ -24,6 +24,7 @@ __pycache__/
 venv/
 
 # LaTeX build artifacts.
+paper_latex/
 paper_latex/*.aux
 paper_latex/*.bbl
 paper_latex/*.blg
