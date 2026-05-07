@@ -1,0 +1,2 @@
+model,protocol,n_days,macro_mae,macro_mae_std,median_mae,p90_mae,seeds,notes
+LightGBM metadata,P1,0,0.010719788330241179,0.00015988909333498715,0.006351971500384221,0.020158351519506863,5,"semantic features, 12h sample, mean+std over 5 row-sampling/model seeds"
