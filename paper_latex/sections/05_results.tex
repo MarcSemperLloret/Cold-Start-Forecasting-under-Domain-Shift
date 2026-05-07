@@ -1,0 +1,138 @@
+\subsection{Day-Zero Cold-Start Benchmark}
+
+Table~\ref{tab:coldstart} shows the day-zero P1 benchmark. Metadata MLP, edge-aware GraphSAGE, and LightGBM are nearly indistinguishable. The controlled neural comparison is MLP versus GraphSAGE, which isolates graph message passing while keeping the rest of the input pipeline fixed. LightGBM is a tabular sanity check, not a separate few-shot backbone. The warm-start reference remains far lower because it uses local history from the test building and therefore answers a different question.
+
+\begin{table}[t]
+\centering
+\caption{P1 cold-start benchmark on BDG2. Lower macro-MAE is better. The warm-start reference is not a valid cold-start method; it is included only as a practical ceiling.}
+\label{tab:coldstart}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Method & Protocol & Days & Macro-MAE \\
+\midrule
+Metadata MLP & P1 & 0 & $0.01055 \pm 0.00034$ \\
+Edge-aware GraphSAGE & P1 & 0 & $0.01057 \pm 0.00062$ \\
+LightGBM metadata & P1 & 0 & $0.01063$ \\
+Naive daily warm-start reference & P1 & full history & $0.00288$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Across five seeds, the GNN wins on approximately half of test buildings. Per-seed Wilcoxon tests do not support a robust advantage, and aggregate evidence remains non-significant (Fisher $p=0.396$, Stouffer $p=0.592$). This is the first main result: a metadata graph is a plausible prior, but under this protocol it does not outperform strong metadata-only alternatives.
+
+The result should be read as an inductive transfer result rather than an energy-only benchmark. The MLP and GraphSAGE models receive the same static and exogenous information; the difference is whether metadata similarity is also used as a message-passing prior. The absence of a reliable GNN gain therefore motivates the reliability-gated deployment rule evaluated next.
+
+Appendix~B reports additional architecture and per-seed checks. GAT, GIN, and the individual GraphSAGE seeds show the same pattern: small aggregate differences, win rates near 50\%, and no robust per-building advantage.
+
+\subsection{Reliability-Gated Graph Use}
+
+Table~\ref{tab:reliability_gate} evaluates the reliability-gated deployment rule. The threshold is selected once on validation buildings using seed~42 outputs and is then frozen for all five test seeds. The gate uses GraphSAGE for 19.1\% of test buildings. It does not beat the always-GraphSAGE model in mean macro-MAE, because the GNN helps some high-error buildings that the conservative gate rejects. Its value is risk control: negative transfer relative to the metadata MLP drops from 48.3\% of buildings under always-on GraphSAGE to 9.1\% under the gate, while mean macro-MAE remains close to the MLP baseline.
+
+\begin{table}[t]
+\centering
+\caption{Reliability-gated graph use on BDG2-P1. Values are mean $\pm$ standard deviation over five test seeds. The gate threshold is selected only on validation buildings. NTR is the fraction of buildings where the selected prediction is worse than the metadata MLP.}
+\label{tab:reliability_gate}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+Method & Macro-MAE & Graph use & NTR vs MLP \\
+\midrule
+Metadata MLP & $0.01083 \pm 0.00038$ & 0.0\% & -- \\
+GraphSAGE & $0.01066 \pm 0.00077$ & 100.0\% & 48.3\% \\
+Reliability gate & $0.01079 \pm 0.00035$ & 19.1\% & 9.1\% \\
+Random selector (expected) & $0.01074 \pm 0.00043$ & 50.0\% & -- \\
+Oracle selector & $0.00961 \pm 0.00024$ & 51.7\% & 0.0\% \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+The oracle selector shows that there is substantial headroom if graph-beneficial buildings could be identified perfectly. The reliability gate only partially closes this gap, which is informative: metadata-derived reliability is sufficient to avoid much of the harm from graph propagation, but not sufficient to recover all graph opportunities. This motivates the later diagnostic result that operational coupling, not descriptive metadata alone, is the missing signal.
+
+\subsection{Graph Structure Learning Check}
+
+Appendix~B reports a three-seed Graph Structure Learning check. We use three seeds because GSL is a supporting stress test of the fixed-topology assumption, not part of the primary MLP--GraphSAGE claim, and because each run trains a denser $k=20$ scorer. GSL reduces aggregate macro-MAE by 4.7\% relative to the MLP, but the effect is not significant per building ($p=0.45$) and is essentially tied with a fixed denser graph. We therefore treat learned topology as supporting evidence rather than as the main contribution; it does not remove the need for reliability-gated graph use.
+
+\subsection{Domain Shift Under Leave-Site-Out}
+
+P2 is a stricter test because the model must forecast buildings in sites absent from training. At day zero, the metadata MLP reaches $0.01192 \pm 0.00051$ macro-MAE, while GraphSAGE reaches $0.01250 \pm 0.00100$. Thus, the graph prior is not merely neutral under domain shift; it is slightly detrimental before calibration. This supports a cautious interpretation of metadata graphs: they can propagate a biased prior when the validation-site topology does not match held-out sites.
+
+\subsection{Few-Shot Calibration Curves}
+
+Table~\ref{tab:fewshot} summarizes P1 and P2 calibration curves using the same MLP and GraphSAGE backbones as the day-zero comparison. The main effect is immediate. One day of local observations reduces MAE by 50.6\% for the MLP in P1 and 46.6\% in P2. The GNN shows a similar reduction, indicating that local calibration dominates the choice of metadata prior once any target observations are available.
+
+\begin{table}[t]
+\centering
+\caption{Few-shot calibration on BDG2. Values are macro-MAE mean $\pm$ standard deviation over five seeds.}
+\label{tab:fewshot}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+Protocol & Model & 0 days & 1 day & 7 days & 30 days \\
+\midrule
+P1 & MLP & $0.01055 \pm 0.00034$ & $0.00521 \pm 0.00017$ & $0.00497 \pm 0.00015$ & $0.00489 \pm 0.00017$ \\
+P1 & GNN & $0.01057 \pm 0.00062$ & $0.00520 \pm 0.00028$ & $0.00501 \pm 0.00028$ & $0.00493 \pm 0.00028$ \\
+P2 & MLP & $0.01192 \pm 0.00051$ & $0.00637 \pm 0.00013$ & $0.00563 \pm 0.00010$ & $0.00546 \pm 0.00015$ \\
+P2 & GNN & $0.01250 \pm 0.00100$ & $0.00632 \pm 0.00015$ & $0.00563 \pm 0.00011$ & $0.00551 \pm 0.00020$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\linewidth]{fig1_fewshot_curve.pdf}
+\caption{Few-shot calibration curves on BDG2 P1 and P2. One day of local observations removes nearly half of cold-start macro-MAE, and the MLP/GNN gap largely disappears after calibration.}
+\label{fig:fewshot}
+\end{figure}
+
+\subsection{Which Calibrator Should Be Used?}
+
+Table~\ref{tab:calibrators} compares residual model calibration with local baselines that ignore the metadata model. Residual bias calibration is the safest one-day correction. With 7--30 days, hour-specific residual calibration and local hourly profiles become stronger. In BDG2-P1, the MLP hour-bias calibrator reaches 0.00449 at 30 days, while a pure local hourly profile reaches 0.00421. In P2, the same pattern is stronger: the local hourly profile reaches 0.00438 at 30 days.
+
+\begin{table}[t]
+\centering
+\caption{Calibration method comparison for the MLP prior and local baselines. Values are macro-MAE; all BDG2 values are aggregated over five seeds.}
+\label{tab:calibrators}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrr}
+\toprule
+Dataset/protocol & Method & 1 day & 7 days & 30 days \\
+\midrule
+BDG2-P1 & MLP + residual bias & 0.00515 & 0.00497 & 0.00489 \\
+BDG2-P1 & MLP + hour-bias & 0.00511 & 0.00463 & 0.00449 \\
+BDG2-P1 & Local mean & 0.00538 & 0.00506 & 0.00490 \\
+BDG2-P1 & Local hourly profile & 0.00528 & 0.00447 & 0.00421 \\
+\midrule
+BDG2-P2 & MLP + residual bias & 0.00626 & 0.00563 & 0.00546 \\
+BDG2-P2 & MLP + hour-bias & 0.00580 & 0.00498 & 0.00468 \\
+BDG2-P2 & Local mean & 0.00670 & 0.00572 & 0.00565 \\
+BDG2-P2 & Local hourly profile & 0.00613 & 0.00472 & 0.00438 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+These results define a deployment hierarchy. At day zero, a metadata prior is needed. With one day, residual bias correction is robust and usually better than ignoring the model. With 7--30 days, local hourly profiles become highly competitive, showing that the value of a global metadata prior decreases as local coverage grows.
+
+\begin{table}[t]
+\centering
+\caption{Deployment hierarchy implied by the benchmark. The recommended predictor changes with the information available at deployment time.}
+\label{tab:deployment_hierarchy}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llll}
+\toprule
+Regime & Available information & Recommended predictor & Main evidence \\
+\midrule
+Day zero & Metadata, weather, calendar & Metadata MLP or LightGBM & Stable baseline; no target history required \\
+Day zero, reliable graph & Metadata plus reliable train-neighbor structure & Reliability-gated GraphSAGE & NTR reduced from 48.3\% to 9.1\% \\
+One day & Initial local residuals & Residual bias calibration & 46--51\% MAE reduction in BDG2 \\
+Seven to thirty days & Local hourly pattern & Hour-bias or local hourly profile & Strongest local-history regime \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\FloatBarrier

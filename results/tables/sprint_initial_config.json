@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "sample_every_hours": 6,
+  "clean_missing_threshold": 0.15,
+  "train_end": "2016-11-01",
+  "test_start": "2017-01-01"
+}

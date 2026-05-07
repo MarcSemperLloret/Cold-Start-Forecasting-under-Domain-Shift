@@ -1,0 +1,5 @@
+method,protocol,n_days,macro_mae,macro_mae_std,median_mae,p90_mae,seeds,notes
+Naive daily (warm-start ref.),P1,inf,0.002876863371847,,,,1,uses full history — not a cold-start method
+Metadata MLP,P1,0,0.010549463865665621,0.0003028472425665756,0.006312624690226999,0.019737117656615198,5,mean±std over 5 seeds (fewshot_p1.py)
+Edge-aware GraphSAGE,P1,0,0.01057166694772542,0.0005541099906860922,0.0061098094536225,0.01981323664486612,5,mean±std over 5 seeds (fewshot_p1.py)
+LightGBM (metadata),P1,0,0.0106302203124089,,0.0058901450077179,0.0218154278456083,1,"tree baseline, semantic features"

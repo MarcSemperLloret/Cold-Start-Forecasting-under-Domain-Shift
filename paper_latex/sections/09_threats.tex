@@ -1,0 +1,7 @@
+The main threat to validity is architectural coverage. We evaluate edge-aware GraphSAGE, GAT, GIN, and a Graph Structure Learning extension, but do not claim that all graph forecasters would fail. Graphs built from physical connectivity, control-system links, richer operational metadata, or leakage-free dynamic edges may behave differently; the Lamb exception explicitly motivates this direction.
+
+A second threat is dataset coverage. BDG2 is large and public, but remains one main commercial-building dataset. IDEAL provides residential external validation with a different target and metadata schema, so it supports qualitative mechanism checking rather than identical effect-size claims.
+
+A third threat concerns the metric and deployment setting. Macro-MAE on $\log(1+\mathrm{kWh}/m^2)$ is appropriate for testing inductive generalization across heterogeneous buildings, but it is not a direct operational cost metric. The experiments are also offline: real deployments may face delayed metering, sensor faults, occupancy changes, and concept drift.
+
+Finally, the Lamb site result is a subgroup finding. It is strong after correction and consistent at the building level, but it remains a hypothesis about campus operational coupling until validated with direct BMS connectivity, shared plant, or co-metering information.

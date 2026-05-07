@@ -1,0 +1,103 @@
+{
+  "k": [
+    3,
+    5,
+    10,
+    20
+  ],
+  "features": {
+    "g_use": {
+      "categorical": [
+        "primaryspaceusage",
+        "sub_primaryspaceusage",
+        "industry",
+        "subindustry"
+      ],
+      "numeric": []
+    },
+    "g_site": {
+      "categorical": [
+        "site_id",
+        "timezone"
+      ],
+      "numeric": [
+        "lat",
+        "lng"
+      ]
+    },
+    "g_size": {
+      "categorical": [],
+      "numeric": [
+        "log_sqm",
+        "yearbuilt",
+        "numberoffloors"
+      ]
+    },
+    "g_semantic": {
+      "categorical": [
+        "primaryspaceusage",
+        "sub_primaryspaceusage",
+        "industry",
+        "subindustry"
+      ],
+      "numeric": [
+        "log_sqm",
+        "yearbuilt",
+        "numberoffloors"
+      ]
+    },
+    "g_climate": {
+      "categorical": [],
+      "numeric": [
+        "climate_airTemperature_mean",
+        "climate_airTemperature_std",
+        "climate_dewTemperature_mean",
+        "climate_windSpeed_mean",
+        "climate_seaLvlPressure_mean"
+      ]
+    },
+    "g_all": {
+      "categorical": [
+        "primaryspaceusage",
+        "sub_primaryspaceusage",
+        "industry",
+        "subindustry",
+        "site_id",
+        "timezone"
+      ],
+      "numeric": [
+        "log_sqm",
+        "lat",
+        "lng",
+        "yearbuilt",
+        "numberoffloors",
+        "climate_airTemperature_mean",
+        "climate_airTemperature_std",
+        "climate_dewTemperature_mean",
+        "climate_windSpeed_mean",
+        "climate_seaLvlPressure_mean"
+      ]
+    },
+    "g_all_nosite": {
+      "categorical": [
+        "primaryspaceusage",
+        "sub_primaryspaceusage",
+        "industry",
+        "subindustry"
+      ],
+      "numeric": [
+        "log_sqm",
+        "lat",
+        "lng",
+        "yearbuilt",
+        "numberoffloors",
+        "climate_airTemperature_mean",
+        "climate_airTemperature_std",
+        "climate_dewTemperature_mean",
+        "climate_windSpeed_mean",
+        "climate_seaLvlPressure_mean"
+      ]
+    }
+  },
+  "seed": 42
+}

@@ -1,0 +1,3 @@
+feature,n,spearman_rho,pvalue,significant_05
+mean_behavioral_corr,279,0.0056,0.9259,False
+mean_distance,279,0.0098,0.8701,False

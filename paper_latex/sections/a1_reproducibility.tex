@@ -1,0 +1,23 @@
+\begingroup
+\sloppy
+
+All reported splits are frozen before model training. P1 split files are stored in \texttt{results/splits/} with train, validation, and test building lists. P2 split files are stored analogously in the same directory. Neural results use seeds $\{0,7,42,99,123\}$ unless explicitly stated otherwise.
+
+The main scripts are:
+
+\begin{itemize}
+    \item \texttt{src/data/sprint\_initial\_pipeline.py}: BDG2 filtering, clean/broad building sets, P1 split generation.
+    \item \texttt{src/data/p2\_splits.py}: leave-site-out split generation.
+    \item \texttt{src/models/metadata\_graph\_p1.py}: metadata MLP and GraphSAGE cold-start models.
+    \item \texttt{src/models/fewshot\_p1.py}: residual bias and hour-bias calibration curves for P1/P2.
+    \item \texttt{src/analysis/diagnostic\_transfer.py}: per-building GNN-vs-MLP statistics.
+    \item \texttt{src/analysis/homophily\_deep.py}: behavioral homophily diagnostics.
+    \item \texttt{src/analysis/bias\_decomposition.py}: oracle bias decomposition and metadata predictability.
+    \item \texttt{src/analysis/calibration\_relevance.py}: extended calibrator comparison and IDEAL bias diagnostics.
+\end{itemize}
+
+The main aggregate tables are generated from saved predictions rather than manually edited. The key output families are the cold-start benchmarks, few-shot benchmarks, per-building transfer diagnostics, homophily diagnostics, bias decomposition summaries, and extended calibration summaries.
+
+Hyperparameters are selected on validation data. The reported neural experiments use a 12-hour sample interval for computational tractability. Feature scalers are fit only on training buildings and training timestamps. Test-building consumption is never used for graph construction, scaler fitting, or hyperparameter selection.
+
+\endgroup

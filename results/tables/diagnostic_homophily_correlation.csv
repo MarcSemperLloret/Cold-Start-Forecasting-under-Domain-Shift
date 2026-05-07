@@ -1,0 +1,5 @@
+feature,n,spearman_rho,pvalue,significant_05
+local_homophily_use,293,-0.001,0.9864,False
+mean_distance,293,-0.0251,0.6692,False
+degree,293,-0.068,0.2462,False
+train_neighbor_fraction,293,0.0783,0.1814,False

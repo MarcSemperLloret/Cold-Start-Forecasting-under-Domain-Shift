@@ -1,0 +1,4 @@
+split,n_buildings,n_sites,sites
+train,1066,14,"Bear, Bobcat, Bull, Crow, Gator, Hog, Lamb, Moose, Mouse, Panther, Peacock, Rat, Shrew, Wolf"
+valid,102,1,Eagle
+test,296,3,"Cockatoo, Fox, Robin"

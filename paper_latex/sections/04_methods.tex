@@ -1,0 +1,93 @@
+\subsection{Day-Zero Metadata Priors}
+
+The experimental design separates three possible sources of improvement: tabular metadata modeling, neural capacity, and graph message passing. We compare three day-zero models. The first is a LightGBM regressor trained on metadata, calendar variables, and weather. The second is a metadata MLP that embeds categorical metadata and concatenates it with normalized continuous metadata and temporal covariates. The third is an edge-aware GraphSAGE model that applies message passing over a metadata-induced graph before decoding the forecast. This comparison is intentionally conservative: any claimed graph benefit would need to appear over a non-graph model with access to the same metadata.
+
+The graph is built using $k$-nearest neighbors in a metadata feature space. The main graph excludes explicit site identifiers and uses usage category, sub-usage, floor area, number of floors, construction year, coordinates, and climate aggregates. Edges are directed from neighbor buildings to target buildings. For test buildings, only train-to-test messages are used during evaluation. This prevents a transductive setting in which test buildings exchange information with each other.
+
+\subsection{Graph Message-Passing Priors}
+
+Let $h_b^{(0)}$ be the metadata embedding for building $b$. The main graph prior is an edge-aware GraphSAGE variant. For an edge $u\rightarrow b$ with scalar metadata-similarity weight $w_{ub}$ and edge attributes $e_{ub}$, the message is
+\begin{equation}
+    m_{u\rightarrow b}^{(\ell)}
+    =
+    w_{ub}\,\alpha_{ub}^{(\ell)}
+    \left(g(e_{ub}) \odot h_u^{(\ell)}\right),
+\end{equation}
+where $g(\cdot)$ is a sigmoid edge gate and $\alpha_{ub}^{(\ell)}$ is a learned sigmoid edge attention score computed from $(h_u^{(\ell)},h_b^{(\ell)},e_{ub})$. The neighbor representation is normalized by the sum of effective incoming weights,
+\begin{equation}
+    \tilde{h}_b^{(\ell)}
+    =
+    \frac{
+    \sum_{u\in\mathcal{N}(b)} m_{u\rightarrow b}^{(\ell)}
+    }{
+    \sum_{u\in\mathcal{N}(b)} w_{ub}\alpha_{ub}^{(\ell)}+\epsilon
+    },
+\end{equation}
+and the node update is
+\begin{equation}
+    h_b^{(\ell+1)}
+    =
+    \sigma\left(W_{self}h_b^{(\ell)}+W_{nbr}\tilde{h}_b^{(\ell)}\right).
+\end{equation}
+The resulting graph representation is fused with temporal covariates and decoded by an MLP. The model is inductive because a new test building can be embedded from metadata and connected to training buildings without retraining parameters.
+
+We also test architectural sensitivity with two additional message-passing families on the same P1 graph protocol: a GAT-style attention layer and a GIN-style sum-aggregation layer. These are robustness checks rather than new proposed architectures.
+
+\subsection{Graph Structure Learning}
+
+Fixed $k$-NN construction imposes a prior on which buildings should communicate. As a supporting check, we train a Graph Structure Learning (GSL) variant~\citep{franceschi2019gsl} that augments GraphSAGE with a two-layer edge scorer. For candidate edge $u\rightarrow b$, the scorer maps $(h_u,h_b,e_{ub})$ to $s_{ub}\in(0,1)$ and replaces the fixed distance weight $w_{ub}$ with $\tilde{w}_{ub}=w_{ub}s_{ub}$. The scorer is trained end-to-end and uses only metadata-derived node and edge attributes at test time, preserving the inductive no-leakage protocol. The candidate graph uses $k=20$ neighbors to let the scorer prune or amplify a denser neighborhood.
+
+\subsection{Reliability-Gated Graph Use}
+
+The aggregate graph result suggests a deployment risk: always using message passing can help some buildings while harming many others. We therefore evaluate a simple reliability-gated rule that decides whether to use the graph prediction or fall back to the metadata MLP. The rule is deliberately lightweight and leakage-free.
+
+For each target building, we compute a reliability score from graph quantities available before observing the target series: number of incoming train neighbors, mean inverse metadata distance, fraction of train neighbors with the same site, fraction with the same primary use, number of train buildings at the same site, and number of train buildings with the same site--use pair. Counts are log-transformed, features are standardized, and the reliability score is the mean standardized value. A threshold $\tau$ is selected on the validation buildings to minimize day-zero MAE:
+\begin{equation}
+    \hat{y}^{gate}_b =
+    \begin{cases}
+        \hat{y}^{GNN}_b, & r_b \geq \tau,\\
+        \hat{y}^{MLP}_b, & r_b < \tau,
+    \end{cases}
+\end{equation}
+where $r_b$ is the reliability score. The threshold is then frozen and applied to test buildings across all seeds. This is not intended as a new high-capacity forecaster; it is a deployment safeguard that tests whether metadata-graph use can be restricted to neighborhoods where transfer is more reliable.
+
+\subsection{Local Calibration}
+
+For a deployed building, we evaluate calibration from the first $N \in \{0,1,3,7,30\}$ days of local observations. The simplest calibrator estimates a residual bias:
+\begin{equation}
+    \hat{\beta}_b =
+    \frac{1}{|\mathcal{C}_b|}
+    \sum_{t \in \mathcal{C}_b}
+    \left(y_b(t)-\hat{y}_b(t)\right),
+\end{equation}
+where $\mathcal{C}_b$ is the calibration window. Predictions after the calibration window are corrected as
+\begin{equation}
+    \hat{y}^{cal}_b(t)=\hat{y}_b(t)+\hat{\beta}_b.
+\end{equation}
+
+We also evaluate an hour-bias calibrator, which estimates a separate residual offset by hour of day, and two local baselines that ignore the metadata model: a local mean and a local hourly profile. These baselines test whether, after enough local history, the prior model is still needed. An exploratory FOMAML-ANIL adaptation check is reported in Appendix~B.
+
+\subsection{Boundary to Sequential Warm-Start Models}
+
+The benchmark separates day-zero inductive forecasting from sequence modeling with local target context. Temporal convolutional, recurrent, or transformer forecasters can be strong when a recent target window from the same building is available, but that setting is not day-zero cold-start. We therefore use local-history methods only as warm-start or calibration references. The comparison is about whether metadata and relational priors can replace missing target history.
+
+Table~\ref{tab:regime_roles} summarizes the role of each comparison. The main controlled comparison is the MLP--GraphSAGE pair, which uses the same metadata, weather, calendar covariates, seeds, splits, and calibration protocol. LightGBM is included as a non-neural tabular sanity check at day zero. Local-only and warm-start references answer different questions and are therefore not used to claim superiority of one zero-shot prior over another.
+
+\begin{table}[t]
+\centering
+\caption{Role of each model family in the benchmark.}
+\label{tab:regime_roles}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llll}
+\toprule
+Comparison & Target-history access & Main question & Use in claims \\
+\midrule
+MLP vs GraphSAGE & none at day zero; same few-shot windows after deployment & Is the graph prior reliably better than the same metadata prior? & Primary controlled comparison \\
+LightGBM metadata & none & Is the neural metadata prior stronger than a tabular baseline? & Day-zero sanity check \\
+MLP/GNN + residual calibration & first 1--30 local days & How quickly does the same prior adapt locally? & Primary few-shot comparison \\
+Local mean/hourly profile & first 1--30 local days & When does local history alone become sufficient? & Calibration reference \\
+Sequential warm-start models & rolling local target context & What happens in a different warm-start regime? & Not a zero-shot baseline \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

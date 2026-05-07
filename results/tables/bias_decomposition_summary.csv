@@ -1,0 +1,9 @@
+analysis,description,value,n_buildings,ci_low,ci_high
+oracle_bias_fraction,Fraction of MAE attributable to per-building offset,0.3839,293,0.3523,0.4162
+mean_oracle_bias_abs,Mean absolute per-building oracle offset,0.0094,293,0.0075,0.012
+raw_macro_mae,Mean per-building cold-start MAE before oracle bias correction,0.0106,293,0.0087,0.013
+oracle_corrected_macro_mae,Mean per-building MAE after oracle bias correction,0.0047,293,0.0042,0.0055
+metadata_regression_r2,CV Ridge R2 predicting oracle bias from metadata,-1.7088,293,-8.1959,-0.0006
+metadata_nonlinear_best_r2,Best CV R2 predicting oracle bias from nonlinear metadata model (random_forest),-0.044,293,-0.0792,0.0048
+within_site_variance_pct,% of oracle bias variance within (not between) sites,89.4,293,34.3,94.9
+fisher_combined_p,Fisher combined p-value across 5 seeds (GNN vs MLP Wilcoxon),0.3957,293,,

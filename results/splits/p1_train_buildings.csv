@@ -1,0 +1,1025 @@
+building_id,site_id,primaryspaceusage,sqm,missing_ratio
+Bear_assembly_Beatrice,Bear,Entertainment/public assembly,2802.0,0.0022229822161422
+Bear_assembly_Diana,Bear,Entertainment/public assembly,121.2,0.129046967624259
+Bear_assembly_Genia,Bear,Entertainment/public assembly,24256.1,0.029297765617875
+Bear_assembly_Jose,Bear,Entertainment/public assembly,3361.2,0.0035909712722298
+Bear_assembly_Ruby,Bear,Entertainment/public assembly,11538.3,0.0022799817601459
+Bear_education_Alfredo,Bear,Education,609.8,0.0138508891928864
+Bear_education_Alvaro,Bear,Education,10181.1,0.0035909712722298
+Bear_education_Augusta,Bear,Education,14017.9,0.003875968992248
+Bear_education_Austin,Bear,Education,2031.4,0.0027929776561787
+Bear_education_Babara,Bear,Education,8749.1,0.0113429092567259
+Bear_education_Benita,Bear,Education,13142.2,0.0230848153214774
+Bear_education_Bob,Bear,Education,28360.3,0.0001139990880072
+Bear_education_Bonita,Bear,Education,389.2,0.0315777473780209
+Bear_education_Bulah,Bear,Education,20504.0,0.005813953488372
+Bear_education_Chad,Bear,Education,39101.5,0.0054719562243502
+Bear_education_Chun,Bear,Education,4292.5,0.0240538075695394
+Bear_education_Clint,Bear,Education,3836.6,0.0026789785681714
+Bear_education_Danna,Bear,Education,9663.4,0.0001709986320109
+Bear_education_Darrell,Bear,Education,5234.4,0.020063839489284
+Bear_education_Deena,Bear,Education,1716.3,0.0330597355221158
+Bear_education_Derek,Bear,Education,6331.0,0.0130528955768353
+Bear_education_Fannie,Bear,Education,10788.0,0.0441176470588235
+Bear_education_Herb,Bear,Education,2212.5,0.0023369813041495
+Bear_education_Herman,Bear,Education,371.6,0.0024509803921568
+Bear_education_Holly,Bear,Education,722.9,0.0155038759689922
+Bear_education_Irene,Bear,Education,2415.1,0.022172822617419
+Bear_education_Iris,Bear,Education,5456.5,0.0001139990880072
+Bear_education_Katy,Bear,Education,13752.6,0.020234838121295
+Bear_education_Leonel,Bear,Education,6988.9,0.0002279981760145
+Bear_education_Lewis,Bear,Education,4588.3,0.022172822617419
+Bear_education_Lorie,Bear,Education,11212.8,0.0136228910168718
+Bear_education_Marsha,Bear,Education,10304.7,0.0024509803921568
+Bear_education_Marta,Bear,Education,4455.1,0.0021089831281349
+Bear_education_Maryjane,Bear,Education,7998.1,0.0073529411764705
+Bear_education_Oscar,Bear,Education,2186.3,0.0024509803921568
+Bear_education_Paola,Bear,Education,12802.6,0.000797993616051
+Bear_education_Patricia,Bear,Education,16996.0,0.0023369813041495
+Bear_education_Sandy,Bear,Education,1351.0,0.009860921112631
+Bear_education_Santos,Bear,Education,1349.3,0.022172822617419
+Bear_education_Sharon,Bear,Education,5261.7,0.0011969904240766
+Bear_education_Shelley,Bear,Education,22378.8,0.020063839489284
+Bear_education_Thuy,Bear,Education,25122.2,0.0037049703602371
+Bear_education_Val,Bear,Education,16469.9,0.0004559963520291
+Bear_education_Wade,Bear,Education,10552.8,0.020063839489284
+Bear_education_Wilton,Bear,Education,28273.4,0.0047879616963064
+Bear_education_Wm,Bear,Education,8679.0,0.0068399452804377
+Bear_education_Yuri,Bear,Education,3793.7,0.0025079799361605
+Bear_education_Yvette,Bear,Education,1423.8,0.0076949384404924
+Bear_education_Zandra,Bear,Education,14372.7,0.0071249430004559
+Bear_lodging_Erick,Bear,Lodging/residential,6688.5,0.0049589603283173
+Bear_lodging_Evan,Bear,Lodging/residential,17205.6,0.022172822617419
+Bear_parking_Bruce,Bear,Parking,28441.3,0.0075239398084815
+Bear_public_Arlean,Bear,Public services,12131.4,0.1397628818969448
+Bear_public_Lowell,Bear,Public services,12299.8,0.0201208390332877
+Bear_public_Orville,Bear,Public services,2700.0,0.020063839489284
+Bear_public_Rayna,Bear,Public services,15469.7,0.020063839489284
+Bear_public_Valorie,Bear,Public services,17598.2,0.0001139990880072
+Bear_science_Eleanor,Bear,Technology/science,3081.3,0.0234268125854993
+Bear_utility_Sidney,Bear,Utility,2176.9,0.0154468764249886
+Bobcat_assembly_Billy,Bobcat,Entertainment/public assembly,19859.1,0.1362859097127223
+Bobcat_assembly_Camilla,Bobcat,Entertainment/public assembly,3696.4,0.1374829001367989
+Bobcat_assembly_Franklin,Bobcat,Entertainment/public assembly,15047.4,0.0818513451892384
+Bobcat_education_Alissa,Bobcat,Education,11254.8,0.0021659826721386
+Bobcat_education_Jayne,Bobcat,Education,6259.5,0.1194710442316461
+Bobcat_education_Toni,Bobcat,Education,2033.8,0.1182170542635659
+Bobcat_education_Whitney,Bobcat,Education,6957.1,0.1359439124487004
+Bobcat_lodging_Darin,Bobcat,Lodging/residential,8220.1,0.0619585043319653
+Bobcat_lodging_Melaine,Bobcat,Lodging/residential,3294.8,0.0599635202918376
+Bobcat_lodging_Nickolas,Bobcat,Lodging/residential,4834.1,0.0595075239398084
+Bobcat_office_Nikita,Bobcat,Office,3895.7,0.0847583219334245
+Bobcat_other_Jovita,Bobcat,Other,416.4,0.0892612859097127
+Bobcat_other_Timothy,Bobcat,Other,938.6,0.0018239854081167
+Bobcat_warehouse_Charlie,Bobcat,Warehouse/storage,2213.2,0.0876652986776105
+Bull_assembly_Amalia,Bull,Entertainment/public assembly,52377.0,0.0128248974008207
+Bull_assembly_Beau,Bull,Entertainment/public assembly,46789.1,0.0214888280893752
+Bull_assembly_Brandon,Bull,Entertainment/public assembly,4140.1,0.0214318285453716
+Bull_assembly_Dorethea,Bull,Entertainment/public assembly,3234.8,0.0217168262653898
+Bull_assembly_Freddie,Bull,Entertainment/public assembly,21815.4,0.0019949840401276
+Bull_assembly_Gerri,Bull,Entertainment/public assembly,11079.8,0.0018239854081167
+Bull_assembly_Gigi,Bull,Entertainment/public assembly,39620.5,0.0085499316005471
+Bull_assembly_Lance,Bull,Entertainment/public assembly,24355.6,0.0203488372093023
+Bull_assembly_Lesa,Bull,Entertainment/public assembly,1892.6,0.0018809849521203
+Bull_assembly_Nathanial,Bull,Entertainment/public assembly,23436.5,0.0222868217054263
+Bull_assembly_Nick,Bull,Entertainment/public assembly,32032.8,0.0211468308253534
+Bull_education_Annette,Bull,Education,6484.5,0.0013679890560875
+Bull_education_Arthur,Bull,Education,22083.2,0.0206908344733242
+Bull_education_Barry,Bull,Education,18440.1,0.0216598267213862
+Bull_education_Bernice,Bull,Education,14481.9,0.0211468308253534
+Bull_education_Brady,Bull,Education,3636.5,0.001937984496124
+Bull_education_Brain,Bull,Education,21365.2,0.0196648426812585
+Bull_education_Brandi,Bull,Education,2901.6,0.0025079799361605
+Bull_education_Brenda,Bull,Education,14652.9,0.0192088463292293
+Bull_education_Bryon,Bull,Education,4723.7,0.0019949840401276
+Bull_education_Carl,Bull,Education,25622.0,0.0204628362973096
+Bull_education_Clarita,Bull,Education,18546.0,0.0254787961696306
+Bull_education_Dan,Bull,Education,11941.4,0.0214318285453716
+Bull_education_Dania,Bull,Education,5215.3,0.0190378476972184
+Bull_education_Dora,Bull,Education,15672.4,0.0022229822161422
+Bull_education_Elva,Bull,Education,5631.9,0.0213748290013679
+Bull_education_Fabiola,Bull,Education,10370.1,0.0019949840401276
+Bull_education_Gregory,Bull,Education,17333.1,0.0019949840401276
+Bull_education_Hayley,Bull,Education,17997.4,0.0196078431372549
+Bull_education_Jeffery,Bull,Education,2783.5,0.0205768353853169
+Bull_education_Juan,Bull,Education,26212.8,0.0022799817601459
+Bull_education_Kendra,Bull,Education,16640.3,0.0021089831281349
+Bull_education_Krista,Bull,Education,22263.1,0.0083219334245326
+Bull_education_Lenny,Bull,Education,4294.9,0.020234838121295
+Bull_education_Linnie,Bull,Education,14307.0,0.001937984496124
+Bull_education_Luke,Bull,Education,15458.6,0.0071249430004559
+Bull_education_Lydia,Bull,Education,11712.9,0.0035339717282261
+Bull_education_Lyn,Bull,Education,2418.5,0.0043889648882808
+Bull_education_Magaret,Bull,Education,7954.6,0.0021089831281349
+Bull_education_Mervin,Bull,Education,20255.1,0.0193228454172366
+Bull_education_Miranda,Bull,Education,10008.4,0.0216598267213862
+Bull_education_Myra,Bull,Education,5527.5,0.0018239854081167
+Bull_education_Nina,Bull,Education,12131.0,0.0197788417692658
+Bull_education_Nolan,Bull,Education,8512.6,0.0176698586411308
+Bull_education_Olive,Bull,Education,5370.8,0.0019949840401276
+Bull_education_Pamela,Bull,Education,20904.5,0.0112289101687186
+Bull_education_Patrina,Bull,Education,5054.4,0.0025079799361605
+Bull_education_Racheal,Bull,Education,36560.1,0.0194368445052439
+Bull_education_Reina,Bull,Education,9434.8,0.0066119471044231
+Bull_education_Reynaldo,Bull,Education,4384.2,0.0020519835841313
+Bull_education_Roland,Bull,Education,20071.7,0.0026789785681714
+Bull_education_Roseann,Bull,Education,10241.2,0.0219448244414044
+Bull_education_Shona,Bull,Education,1352.8,0.0214888280893752
+Bull_education_Stewart,Bull,Education,7212.2,0.0181828545371637
+Bull_education_Venita,Bull,Education,4882.9,0.012938896488828
+Bull_education_Violeta,Bull,Education,10330.3,0.0217738258093935
+Bull_lodging_Abby,Bull,Lodging/residential,1054.4,0.0217168262653898
+Bull_lodging_Anibal,Bull,Lodging/residential,4160.6,0.0034199726402188
+Bull_lodging_Carie,Bull,Lodging/residential,3683.5,0.0197218422252621
+Bull_lodging_Charlotte,Bull,Lodging/residential,750.6,0.0015959872321021
+Bull_lodging_Dave,Bull,Lodging/residential,21733.4,0.0046739626082991
+Bull_lodging_Elena,Bull,Lodging/residential,1043.0,0.0031349749202006
+Bull_lodging_Hugo,Bull,Lodging/residential,8062.7,0.0190378476972184
+Bull_lodging_Jeremiah,Bull,Lodging/residential,5326.5,0.0020519835841313
+Bull_lodging_Leonard,Bull,Lodging/residential,3831.4,0.0158458732330141
+Bull_lodging_Perry,Bull,Lodging/residential,6480.4,0.0173848609211126
+Bull_lodging_Travis,Bull,Lodging/residential,69275.1,0.0213178294573643
+Bull_lodging_Xavier,Bull,Lodging/residential,750.6,0.0014249886000911
+Bull_office_Anne,Bull,Office,1499.0,0.0217168262653898
+Bull_office_Chantel,Bull,Office,9654.9,0.0032489740082079
+Bull_office_Claudia,Bull,Office,2272.7,0.0191518467852257
+Bull_office_Debbie,Bull,Office,4782.9,0.0022799817601459
+Bull_office_Efren,Bull,Office,8005.2,0.001766985864113
+Bull_office_Ivette,Bull,Office,3229.1,0.0027359781121751
+Bull_office_Lilla,Bull,Office,16890.2,0.0179548563611491
+Bull_office_Marco,Bull,Office,3165.4,0.0019949840401276
+Bull_office_Myron,Bull,Office,5583.1,0.0051869585043319
+Bull_office_Rob,Bull,Office,30885.3,0.0022799817601459
+Bull_office_Sally,Bull,Office,7705.3,0.005813953488372
+Bull_office_Trevor,Bull,Office,3546.4,0.0013109895120839
+Bull_office_Yvonne,Bull,Office,18019.5,0.0021659826721386
+Bull_public_Hyun,Bull,Public services,45791.7,0.0214318285453716
+Bull_services_Juanita,Bull,Services,44779.2,0.0216028271773825
+Bull_services_Nadine,Bull,Services,36198.8,0.0192088463292293
+Bull_services_Rachelle,Bull,Services,34691.5,0.001937984496124
+Bull_services_Winford,Bull,Services,19904.7,0.0015959872321021
+Cockatoo_assembly_Ed,Cockatoo,Entertainment/public assembly,8833.1,0.0899452804377565
+Cockatoo_assembly_Emilio,Cockatoo,Entertainment/public assembly,6381.8,0.0813383492932056
+Cockatoo_assembly_Evelyn,Cockatoo,Entertainment/public assembly,1822.7,0.1027131782945736
+Cockatoo_assembly_Genoveva,Cockatoo,Entertainment/public assembly,1519.1,0.0818513451892384
+Cockatoo_assembly_Griselda,Cockatoo,Entertainment/public assembly,2671.9,0.0812243502051983
+Cockatoo_assembly_Heath,Cockatoo,Entertainment/public assembly,10361.5,0.081281349749202
+Cockatoo_assembly_Mimi,Cockatoo,Entertainment/public assembly,1046.6,0.0813953488372093
+Cockatoo_assembly_Pierre,Cockatoo,Entertainment/public assembly,4941.9,0.0814523483812129
+Cockatoo_education_Amira,Cockatoo,Education,2641.4,0.1112061103511171
+Cockatoo_education_Arlen,Cockatoo,Education,3745.0,0.0821933424532603
+Cockatoo_education_Brendan,Cockatoo,Education,10856.1,0.0816233470132239
+Cockatoo_education_Brigitte,Cockatoo,Education,25998.0,0.081281349749202
+Cockatoo_education_Clifton,Cockatoo,Education,5292.6,0.0865253077975376
+Cockatoo_education_Collin,Cockatoo,Education,5248.7,0.0815093479252166
+Cockatoo_education_Deloris,Cockatoo,Education,3079.5,0.0852143182854537
+Cockatoo_education_Erik,Cockatoo,Education,13051.8,0.0833333333333333
+Cockatoo_education_Eunice,Cockatoo,Education,12195.5,0.0816803465572275
+Cockatoo_education_Gussie,Cockatoo,Education,2800.4,0.0816803465572275
+Cockatoo_education_Jack,Cockatoo,Education,2918.5,0.0914842681258549
+Cockatoo_education_Janet,Cockatoo,Education,29946.4,0.0813953488372093
+Cockatoo_education_Joeann,Cockatoo,Education,10360.4,0.0855563155494756
+Cockatoo_education_Joel,Cockatoo,Education,887.4,0.0812243502051983
+Cockatoo_education_Julia,Cockatoo,Education,3758.9,0.0835613315093479
+Cockatoo_education_June,Cockatoo,Education,9811.7,0.0823643410852713
+Cockatoo_education_Latrice,Cockatoo,Education,1940.7,0.1289329685362517
+Cockatoo_education_Laurence,Cockatoo,Education,4403.4,0.0996352029183766
+Cockatoo_education_Lionel,Cockatoo,Education,11660.0,0.0888052895576835
+Cockatoo_education_Magdalena,Cockatoo,Education,846.4,0.0830483356133151
+Cockatoo_education_Marva,Cockatoo,Education,10123.7,0.0974122207022343
+Cockatoo_education_Maynard,Cockatoo,Education,443.4,0.082250341997264
+Cockatoo_education_Mayra,Cockatoo,Education,11546.8,0.082079343365253
+Cockatoo_education_Minh,Cockatoo,Education,4697.8,0.0837323301413588
+Cockatoo_education_Nelda,Cockatoo,Education,6930.5,0.0819083447332421
+Cockatoo_education_Oliver,Cockatoo,Education,16780.6,0.0815093479252166
+Cockatoo_education_Shawn,Cockatoo,Education,4453.2,0.0812243502051983
+Cockatoo_education_Tyler,Cockatoo,Education,19928.2,0.0816803465572275
+Cockatoo_industrial_Nathaniel,Cockatoo,Manufacturing/industrial,10360.4,0.0855563155494756
+Cockatoo_industrial_Sarita,Cockatoo,Manufacturing/industrial,1050.0,0.0812243502051983
+Cockatoo_lodging_Aimee,Cockatoo,Lodging/residential,1966.6,0.0815093479252166
+Cockatoo_lodging_Alicia,Cockatoo,Lodging/residential,3673.2,0.0845303237574099
+Cockatoo_lodging_Ana,Cockatoo,Lodging/residential,1885.1,0.081281349749202
+Cockatoo_lodging_Carmen,Cockatoo,Lodging/residential,3761.8,0.0812243502051983
+Cockatoo_lodging_Cletus,Cockatoo,Lodging/residential,15497.5,0.0815093479252166
+Cockatoo_lodging_Elvia,Cockatoo,Lodging/residential,13962.8,0.0814523483812129
+Cockatoo_lodging_Emory,Cockatoo,Lodging/residential,15681.2,0.0816233470132239
+Cockatoo_lodging_Eric,Cockatoo,Lodging/residential,3830.9,0.0812243502051983
+Cockatoo_lodging_Jarrod,Cockatoo,Lodging/residential,6100.3,0.0824213406292749
+Cockatoo_lodging_Javier,Cockatoo,Lodging/residential,12411.3,0.0812243502051983
+Cockatoo_lodging_Jimmie,Cockatoo,Lodging/residential,2766.2,0.1326379388964888
+Cockatoo_lodging_Judi,Cockatoo,Lodging/residential,1846.5,0.0812243502051983
+Cockatoo_lodging_Katharine,Cockatoo,Lodging/residential,5707.9,0.0816233470132239
+Cockatoo_lodging_Kyle,Cockatoo,Lodging/residential,13275.9,0.0812243502051983
+Cockatoo_lodging_Lana,Cockatoo,Lodging/residential,4541.2,0.0821363429092567
+Cockatoo_lodging_Linwood,Cockatoo,Lodging/residential,3837.1,0.0812243502051983
+Cockatoo_lodging_Lynne,Cockatoo,Lodging/residential,12683.3,0.0812243502051983
+Cockatoo_lodging_Mandy,Cockatoo,Lodging/residential,1698.0,0.0821933424532603
+Cockatoo_lodging_Olga,Cockatoo,Lodging/residential,3758.0,0.0812243502051983
+Cockatoo_lodging_Raphael,Cockatoo,Lodging/residential,7724.0,0.0815093479252166
+Cockatoo_lodging_Tesha,Cockatoo,Lodging/residential,2239.2,0.0877222982216142
+Cockatoo_lodging_Tessie,Cockatoo,Lodging/residential,15727.5,0.0814523483812129
+Cockatoo_office_Alton,Cockatoo,Office,3972.1,0.0815093479252166
+Cockatoo_office_Christy,Cockatoo,Office,17376.7,0.0818513451892384
+Cockatoo_office_Elbert,Cockatoo,Office,3772.9,0.0831623347013224
+Cockatoo_office_Georgia,Cockatoo,Office,14672.4,0.0813383492932056
+Cockatoo_office_Giovanni,Cockatoo,Office,10710.6,0.0833903328773369
+Cockatoo_office_Jodie,Cockatoo,Office,2884.9,0.0836183310533515
+Cockatoo_office_Kristin,Cockatoo,Office,4603.6,0.0816233470132239
+Cockatoo_office_Laila,Cockatoo,Office,10254.6,0.0817943456452348
+Cockatoo_office_Lorraine,Cockatoo,Office,1070.6,0.0849863201094391
+Cockatoo_office_Margaret,Cockatoo,Office,8572.3,0.0823643410852713
+Cockatoo_office_Paige,Cockatoo,Office,12151.2,0.0812243502051983
+Cockatoo_office_Pansy,Cockatoo,Office,8173.3,0.0819083447332421
+Cockatoo_office_Rodney,Cockatoo,Office,4364.7,0.0812243502051983
+Cockatoo_office_Roxanna,Cockatoo,Office,2008.4,0.0825923392612859
+Cockatoo_public_Caleb,Cockatoo,Public services,12710.7,0.0817373461012311
+Cockatoo_public_Harland,Cockatoo,Public services,4698.8,0.0819083447332421
+Cockatoo_public_Leah,Cockatoo,Public services,22299.1,0.081281349749202
+Cockatoo_public_Shad,Cockatoo,Public services,10345.7,0.0815663474692202
+Cockatoo_public_Valerie,Cockatoo,Public services,22582.1,0.0812243502051983
+Cockatoo_religion_Diedre,Cockatoo,Religious worship,2062.5,0.0812243502051983
+Crow_education_Kate,Crow,Education,6320.2,0.1210670314637483
+Crow_education_Keisha,Crow,Education,14173.2,0.0725604195166438
+Crow_education_Omer,Crow,Education,11857.4,0.0721614227086183
+Crow_education_Winston,Crow,Education,8659.1,0.0574555403556771
+Eagle_assembly_Benny,Eagle,Entertainment/public assembly,4642.8,0.0
+Eagle_assembly_Candice,Eagle,Entertainment/public assembly,7867.8,0.0199498404012767
+Eagle_assembly_Herbert,Eagle,Entertainment/public assembly,7691.3,0.0007409940720474
+Eagle_assembly_Ian,Eagle,Entertainment/public assembly,34376.3,0.0199498404012767
+Eagle_assembly_Josie,Eagle,Entertainment/public assembly,6827.3,0.027359781121751
+Eagle_assembly_Lacy,Eagle,Entertainment/public assembly,15467.3,0.0207478340173278
+Eagle_assembly_Latrina,Eagle,Entertainment/public assembly,26702.1,0.0199498404012767
+Eagle_assembly_Margret,Eagle,Entertainment/public assembly,16797.4,0.0199498404012767
+Eagle_assembly_Noel,Eagle,Entertainment/public assembly,3972.1,0.0
+Eagle_education_Alberto,Eagle,Education,15894.2,0.0199498404012767
+Eagle_education_April,Eagle,Education,7144.5,0.0199498404012767
+Eagle_education_Brianne,Eagle,Education,6857.4,0.0
+Eagle_education_Brooke,Eagle,Education,25384.3,0.0163588691290469
+Eagle_education_Cassie,Eagle,Education,3066.9,0.0199498404012767
+Eagle_education_Jewell,Eagle,Education,16845.9,0.0762083903328773
+Eagle_education_Lino,Eagle,Education,12911.4,0.0006839945280437
+Eagle_education_Paul,Eagle,Education,4008.1,0.0199498404012767
+Eagle_education_Peter,Eagle,Education,41103.8,0.0141928864569083
+Eagle_education_Petra,Eagle,Education,2320.6,0.0199498404012767
+Eagle_education_Roman,Eagle,Education,18621.7,0.0120269037847697
+Eagle_education_Samantha,Eagle,Education,12518.5,0.0200068399452804
+Eagle_education_Shana,Eagle,Education,2359.8,0.0199498404012767
+Eagle_education_Shanna,Eagle,Education,9718.0,0.0199498404012767
+Eagle_education_Shante,Eagle,Education,21566.4,0.0199498404012767
+Eagle_education_Sheena,Eagle,Education,4277.0,0.0199498404012767
+Eagle_education_Teresa,Eagle,Education,5628.2,0.0068969448244414
+Eagle_education_Wesley,Eagle,Education,6604.3,0.0102599179206566
+Eagle_food_Jennifer,Eagle,Food sales and service,3307.8,0.0163018695850433
+Eagle_health_Amy,Eagle,Healthcare,5238.6,0.0199498404012767
+Eagle_health_Margo,Eagle,Healthcare,2379.2,0.0199498404012767
+Eagle_health_Reba,Eagle,Healthcare,19089.0,0.0104309165526675
+Eagle_health_Reuben,Eagle,Healthcare,12083.6,0.0145348837209302
+Eagle_health_Trisha,Eagle,Healthcare,6376.6,0.0063839489284085
+Eagle_health_Vincenza,Eagle,Healthcare,3284.5,0.0199498404012767
+Eagle_lodging_Andy,Eagle,Lodging/residential,6205.4,0.0
+Eagle_lodging_Blake,Eagle,Lodging/residential,3512.0,0.0
+Eagle_lodging_Dawn,Eagle,Lodging/residential,5785.9,0.0189238486092111
+Eagle_lodging_Edgardo,Eagle,Lodging/residential,5392.2,0.0
+Eagle_lodging_Stephanie,Eagle,Lodging/residential,6967.7,0.0119129046967624
+Eagle_lodging_Tressa,Eagle,Lodging/residential,5032.7,0.0117419060647514
+Eagle_office_Amanda,Eagle,Office,8487.9,0.0199498404012767
+Eagle_office_Bridgett,Eagle,Office,5692.5,0.007922936616507
+Eagle_office_Dallas,Eagle,Office,3522.6,0.0012539899680802
+Eagle_office_Damian,Eagle,Office,10606.4,0.0199498404012767
+Eagle_office_Efrain,Eagle,Office,3995.5,0.0033629730962152
+Eagle_office_Elia,Eagle,Office,6014.8,0.0199498404012767
+Eagle_office_Elias,Eagle,Office,5003.8,0.0199498404012767
+Eagle_office_Elvis,Eagle,Office,3972.1,0.0089489284085727
+Eagle_office_Francis,Eagle,Office,14807.3,0.0105449156406748
+Eagle_office_Freida,Eagle,Office,7246.6,0.0073529411764705
+Eagle_office_Isidro,Eagle,Office,2217.7,0.0065549475604195
+Eagle_office_Jackie,Eagle,Office,5737.3,0.0107729138166894
+Eagle_office_Katheleen,Eagle,Office,4202.9,0.0199498404012767
+Eagle_office_Lane,Eagle,Office,4675.5,0.0096329229366165
+Eagle_office_Lillian,Eagle,Office,4844.1,0.0199498404012767
+Eagle_office_Mable,Eagle,Office,2568.4,0.0
+Eagle_office_Mandi,Eagle,Office,820.9,0.0199498404012767
+Eagle_office_Norbert,Eagle,Office,5406.6,0.0199498404012767
+Eagle_office_Patrice,Eagle,Office,12050.2,0.0112289101687186
+Eagle_office_Randolph,Eagle,Office,6038.7,0.0199498404012767
+Eagle_office_Remedios,Eagle,Office,4781.8,0.0199498404012767
+Eagle_office_Ryan,Eagle,Office,2092.5,0.0122549019607843
+Eagle_office_Sheree,Eagle,Office,2907.9,0.0199498404012767
+Eagle_office_Tia,Eagle,Office,11403.5,0.0199498404012767
+Eagle_office_Yadira,Eagle,Office,15101.3,0.0076949384404924
+Eagle_public_Minnie,Eagle,Public services,6807.7,0.0199498404012767
+Eagle_public_Missy,Eagle,Public services,1908.2,0.0199498404012767
+Eagle_public_Ola,Eagle,Public services,8874.7,0.0190378476972184
+Eagle_public_Pearle,Eagle,Public services,22990.8,0.0199498404012767
+Fox_assembly_Audrey,Fox,Entertainment/public assembly,1108.8,0.020063839489284
+Fox_assembly_Boyce,Fox,Entertainment/public assembly,15520.9,0.0208618331053351
+Fox_assembly_Bradley,Fox,Entertainment/public assembly,75207.8,0.0200068399452804
+Fox_assembly_Carlos,Fox,Entertainment/public assembly,6706.9,0.022172822617419
+Fox_assembly_Cathy,Fox,Entertainment/public assembly,13386.0,0.020063839489284
+Fox_assembly_Cecelia,Fox,Entertainment/public assembly,1591.6,0.0001709986320109
+Fox_assembly_Cindy,Fox,Entertainment/public assembly,3765.5,0.000797993616051
+Fox_assembly_Emma,Fox,Entertainment/public assembly,13293.8,0.0006269949840401
+Fox_assembly_Gary,Fox,Entertainment/public assembly,2261.7,0.0002279981760145
+Fox_assembly_Jerrod,Fox,Entertainment/public assembly,94.9,0.0664614683082535
+Fox_assembly_Kathie,Fox,Entertainment/public assembly,1466.6,0.0363657090743274
+Fox_assembly_Lakeisha,Fox,Entertainment/public assembly,898.0,0.0003989968080255
+Fox_assembly_Leeanne,Fox,Entertainment/public assembly,1932.8,5.699954400364797e-05
+Fox_assembly_Renna,Fox,Entertainment/public assembly,16671.4,0.0033629730962152
+Fox_assembly_Terrell,Fox,Entertainment/public assembly,4830.9,0.0046169630642954
+Fox_assembly_Tony,Fox,Entertainment/public assembly,7231.9,0.0001139990880072
+Fox_education_Andre,Fox,Education,17044.0,0.001766985864113
+Fox_education_Burton,Fox,Education,7028.1,0.0005129958960328
+Fox_education_Carleen,Fox,Education,6635.2,5.699954400364797e-05
+Fox_education_Claire,Fox,Education,8145.1,5.699954400364797e-05
+Fox_education_Claude,Fox,Education,17957.6,0.0075239398084815
+Fox_education_Delma,Fox,Education,9181.5,5.699954400364797e-05
+Fox_education_Dewayne,Fox,Education,8892.4,0.0006839945280437
+Fox_education_Eddy,Fox,Education,13015.0,0.0088349293205654
+Fox_education_Eldon,Fox,Education,4613.7,0.0030779753761969
+Fox_education_Elois,Fox,Education,695.0,0.0001709986320109
+Fox_education_Etta,Fox,Education,4497.5,0.0009119927040583
+Fox_education_Gayla,Fox,Education,7271.3,0.0001709986320109
+Fox_education_Geoffrey,Fox,Education,12731.4,0.0071249430004559
+Fox_education_Gloria,Fox,Education,14087.5,0.0201208390332877
+Fox_education_Henrietta,Fox,Education,425.8,0.0199498404012767
+Fox_education_Heriberto,Fox,Education,3174.6,0.0002849977200182
+Fox_education_Janina,Fox,Education,8479.5,0.0053009575923392
+Fox_education_John,Fox,Education,4587.9,0.0116849065207478
+Fox_education_Kendrick,Fox,Education,1052.5,0.0042179662562699
+Fox_education_Kim,Fox,Education,5782.1,5.699954400364797e-05
+Fox_education_Leona,Fox,Education,26286.5,0.0007409940720474
+Fox_education_Lesley,Fox,Education,1555.6,0.0174988600091199
+Fox_education_Lilly,Fox,Education,12236.3,0.0066119471044231
+Fox_education_Long,Fox,Education,12733.7,0.0015959872321021
+Fox_education_Louie,Fox,Education,16645.2,0.0005699954400364
+Fox_education_Maris,Fox,Education,2284.1,0.0002279981760145
+Fox_education_Marlana,Fox,Education,5997.8,0.0078089375284997
+Fox_education_Miguelina,Fox,Education,7831.7,0.0031919744642042
+Fox_education_Ollie,Fox,Education,6698.5,0.0010259917920656
+Fox_education_Ray,Fox,Education,1185.5,5.699954400364797e-05
+Fox_education_Rosie,Fox,Education,8445.2,0.0201208390332877
+Fox_education_Shaun,Fox,Education,6616.9,0.0200068399452804
+Fox_education_Shawanda,Fox,Education,960.1,0.020063839489284
+Fox_education_Shirley,Fox,Education,8220.6,0.028157774737802
+Fox_education_Stacia,Fox,Education,3134.5,0.020063839489284
+Fox_education_Sterling,Fox,Education,4106.6,0.0011399908800729
+Fox_education_Suzan,Fox,Education,4559.5,0.0263337893296853
+Fox_education_Tamika,Fox,Education,8339.9,5.699954400364797e-05
+Fox_education_Theodore,Fox,Education,11389.2,0.0074099407204742
+Fox_education_Tonya,Fox,Education,8444.9,0.0033059735522115
+Fox_education_Virginia,Fox,Education,1186.7,0.0224578203374373
+Fox_education_Wendell,Fox,Education,20402.2,0.0047309621523027
+Fox_education_Willis,Fox,Education,24265.1,0.0026789785681714
+Fox_education_Yolande,Fox,Education,16681.6,0.0178978568171454
+Fox_food_Francesco,Fox,Food sales and service,2310.2,0.0001709986320109
+Fox_health_Lorena,Fox,Healthcare,3428.5,0.021203830369357
+Fox_lodging_Alana,Fox,Lodging/residential,6938.2,0.0003419972640218
+Fox_lodging_Frances,Fox,Lodging/residential,10340.5,0.0039899680802553
+Fox_lodging_Isabell,Fox,Lodging/residential,2875.3,0.0009119927040583
+Fox_lodging_Jina,Fox,Lodging/residential,9888.6,0.0009119927040583
+Fox_lodging_Stephan,Fox,Lodging/residential,3382.2,0.0016529867761057
+Fox_lodging_Wallace,Fox,Lodging/residential,5885.2,0.0007409940720474
+Fox_lodging_Warren,Fox,Lodging/residential,4562.3,0.000797993616051
+Fox_lodging_Winifred,Fox,Lodging/residential,5582.2,0.0011969904240766
+Fox_office_Alice,Fox,Office,18806.8,0.0024509803921568
+Fox_office_Bernard,Fox,Office,4182.2,0.0054149566803465
+Fox_office_Berniece,Fox,Office,2173.2,0.0111149110807113
+Fox_office_Carson,Fox,Office,6891.5,0.0029639762881896
+Fox_office_Clayton,Fox,Office,488.5,5.699954400364797e-05
+Fox_office_Demetrius,Fox,Office,14463.3,0.003875968992248
+Fox_office_Easter,Fox,Office,2766.5,0.012938896488828
+Fox_office_Edythe,Fox,Office,7772.3,0.0003989968080255
+Fox_office_Essie,Fox,Office,12244.3,0.0200068399452804
+Fox_office_Gaylord,Fox,Office,13759.0,0.0106589147286821
+Fox_office_Joy,Fox,Office,6581.0,0.0002279981760145
+Fox_office_Juana,Fox,Office,2671.0,0.030437756497948
+Fox_office_Karima,Fox,Office,4806.1,0.0200068399452804
+Fox_office_Rowena,Fox,Office,3132.0,0.0005699954400364
+Fox_office_Thelma,Fox,Office,11052.3,0.0200068399452804
+Fox_office_Zachary,Fox,Office,13038.5,0.0052439580483356
+Fox_public_Belle,Fox,Public services,1524.6,0.0001139990880072
+Fox_public_Denny,Fox,Public services,4058.1,0.0006269949840401
+Fox_public_Lauren,Fox,Public services,9262.4,0.0018239854081167
+Fox_public_Rhonda,Fox,Public services,9555.6,0.0001709986320109
+Fox_religion_Maurice,Fox,Religious worship,151.3,0.0001709986320109
+Fox_retail_Manie,Fox,Retail,4201.4,0.020063839489284
+Fox_utility_Marian,Fox,Utility,2040.0,0.0200068399452804
+Gator_assembly_Alexa,Gator,Entertainment/public assembly,61.9,0.0507295941632467
+Gator_assembly_Blanca,Gator,Entertainment/public assembly,8573.8,0.0302097583219334
+Gator_assembly_Daisy,Gator,Entertainment/public assembly,33.1,0.0889192886456908
+Gator_assembly_Elliot,Gator,Entertainment/public assembly,100.3,0.1244870041039671
+Gator_assembly_Enid,Gator,Entertainment/public assembly,499.8,0.0329457364341085
+Gator_assembly_Joni,Gator,Entertainment/public assembly,346.4,0.0697104423164614
+Gator_assembly_Kayleigh,Gator,Entertainment/public assembly,142.7,0.0911422708618331
+Gator_assembly_Kimberly,Gator,Entertainment/public assembly,81290.1,0.053579571363429
+Gator_assembly_Lelia,Gator,Entertainment/public assembly,297.3,0.0657204742362061
+Gator_assembly_Lilli,Gator,Entertainment/public assembly,60.2,0.0671454628362973
+Gator_assembly_Loyce,Gator,Entertainment/public assembly,377.7,0.0562585499316005
+Gator_assembly_Lucia,Gator,Entertainment/public assembly,70.1,0.0807683538531691
+Gator_assembly_Maurine,Gator,Entertainment/public assembly,278.7,0.0562585499316005
+Gator_assembly_Regina,Gator,Entertainment/public assembly,919.2,0.0911422708618331
+Gator_assembly_Roy,Gator,Entertainment/public assembly,2461.5,0.0695964432284541
+Gator_assembly_Stacy,Gator,Entertainment/public assembly,79.9,0.084359325125399
+Gator_assembly_Virgie,Gator,Entertainment/public assembly,44.7,0.0603055175558595
+Gator_office_August,Gator,Office,4487.2,0.1299589603283173
+Gator_office_Betty,Gator,Office,542.5,0.0726174190606475
+Gator_office_Hunter,Gator,Office,1314.6,0.0890332877336981
+Gator_office_Julie,Gator,Office,527.7,0.0479936160510715
+Gator_office_Lisa,Gator,Office,3729.3,0.0870953032375741
+Gator_office_Lucy,Gator,Office,16315.4,0.0671454628362973
+Gator_other_Cassandra,Gator,Other,2567.8,0.0397856817145462
+Gator_other_Elfriede,Gator,Other,2665.7,0.0384176926584587
+Gator_other_Glen,Gator,Other,1138.9,0.0807113543091655
+Gator_other_Refugio,Gator,Other,869.3,0.0848723210214318
+Gator_other_Reginald,Gator,Other,3889.0,0.0794573643410852
+Gator_other_Russel,Gator,Other,397.3,0.1149110807113543
+Gator_public_Beulah,Gator,Public services,338.9,0.0356817145462836
+Gator_public_Cheri,Gator,Public services,945.2,0.053579571363429
+Gator_public_Clara,Gator,Public services,523.0,0.0712494300045599
+Gator_public_Dale,Gator,Public services,1710.7,0.0698814409484724
+Gator_public_Dewey,Gator,Public services,333.7,0.0790583675330597
+Gator_public_Dionna,Gator,Public services,945.2,0.0616735066119471
+Gator_public_Erika,Gator,Public services,337.0,0.0937642498860009
+Gator_public_Everette,Gator,Public services,1841.6,0.058937528499772
+Gator_public_Janna,Gator,Public services,2656.1,0.0897742818057455
+Gator_public_Jayme,Gator,Public services,1549.8,0.0397856817145462
+Gator_public_Kenny,Gator,Public services,1540.7,0.034313725490196
+Gator_public_Lindsey,Gator,Public services,458.4,0.0616165070679434
+Gator_public_Lona,Gator,Public services,599.0,0.0767213862289101
+Gator_public_Marcie,Gator,Public services,3275.1,0.0397856817145462
+Gator_public_Natasha,Gator,Public services,6123.5,0.0643524851801185
+Gator_public_Nettie,Gator,Public services,593.8,0.0844163246694026
+Gator_public_Philip,Gator,Public services,406.1,0.0752963976288189
+Gator_public_Randall,Gator,Public services,1806.6,0.0329457364341085
+Gator_public_Ross,Gator,Public services,450.4,0.0991222070223438
+Gator_warehouse_Constance,Gator,Warehouse/storage,1404.7,0.0397856817145462
+Gator_warehouse_Stacie,Gator,Warehouse/storage,1475.2,0.073985408116735
+Hog_assembly_Annemarie,Hog,Entertainment/public assembly,7472.9,0.0144778841769265
+Hog_assembly_Colette,Hog,Entertainment/public assembly,21783.5,0.0009119927040583
+Hog_assembly_Dona,Hog,Entertainment/public assembly,15501.4,0.0004559963520291
+Hog_assembly_Edward,Hog,Entertainment/public assembly,1807.3,0.0199498404012767
+Hog_assembly_Jasmine,Hog,Entertainment/public assembly,5314.1,0.0009119927040583
+Hog_assembly_Letha,Hog,Entertainment/public assembly,50664.7,0.0327177382580939
+Hog_assembly_Pedro,Hog,Entertainment/public assembly,24942.6,0.0135658914728682
+Hog_assembly_Una,Hog,Entertainment/public assembly,8872.2,0.0
+Hog_education_Bruno,Hog,Education,13972.0,0.020063839489284
+Hog_education_Caridad,Hog,Education,24153.8,0.0240538075695394
+Hog_education_Casandra,Hog,Education,26033.7,0.0199498404012767
+Hog_education_Darryl,Hog,Education,994.3,0.0199498404012767
+Hog_education_George,Hog,Education,6719.9,0.0023369813041495
+Hog_education_Jared,Hog,Education,1317.8,0.0023939808481532
+Hog_education_Jewel,Hog,Education,7912.0,5.699954400364797e-05
+Hog_education_Josh,Hog,Education,5630.5,0.0
+Hog_education_Luvenia,Hog,Education,17851.5,0.0179548563611491
+Hog_education_Madge,Hog,Education,6786.0,5.699954400364797e-05
+Hog_education_Rachael,Hog,Education,3715.0,0.0
+Hog_education_Robert,Hog,Education,30925.9,0.0003989968080255
+Hog_education_Roberto,Hog,Education,9365.8,0.008093935248518
+Hog_education_Wayne,Hog,Education,7964.8,0.0008549931600547
+Hog_food_Morgan,Hog,Food sales and service,3085.8,0.0
+Hog_health_Hisako,Hog,Healthcare,11295.6,0.0039899680802553
+Hog_health_Kesha,Hog,Healthcare,10757.1,0.0014249886000911
+Hog_industrial_Jay,Hog,Manufacturing/industrial,5931.6,0.0001709986320109
+Hog_industrial_Joanne,Hog,Manufacturing/industrial,5281.6,0.000797993616051
+Hog_industrial_Mariah,Hog,Manufacturing/industrial,1065.6,0.0
+Hog_lodging_Brian,Hog,Lodging/residential,12876.5,0.0
+Hog_lodging_Celeste,Hog,Lodging/residential,10874.7,0.0001139990880072
+Hog_lodging_Edgar,Hog,Lodging/residential,16494.9,0.0
+Hog_lodging_Francisco,Hog,Lodging/residential,14592.3,0.0
+Hog_lodging_Hal,Hog,Lodging/residential,14241.9,0.0035909712722298
+Hog_lodging_Mauricio,Hog,Lodging/residential,16251.0,5.699954400364797e-05
+Hog_lodging_Retha,Hog,Lodging/residential,17389.0,0.0221158230734154
+Hog_office_Alexis,Hog,Office,2693.4,0.009860921112631
+Hog_office_Alisha,Hog,Office,3103.1,0.0
+Hog_office_Almeda,Hog,Office,6683.1,0.0125968992248062
+Hog_office_Bessie,Hog,Office,8975.5,0.0199498404012767
+Hog_office_Betsy,Hog,Office,23175.3,0.0199498404012767
+Hog_office_Bill,Hog,Office,13375.5,0.0
+Hog_office_Candi,Hog,Office,18156.7,0.001766985864113
+Hog_office_Carri,Hog,Office,2365.6,0.0240538075695394
+Hog_office_Clemencia,Hog,Office,5453.7,0.0166438668490652
+Hog_office_Cordelia,Hog,Office,4420.1,0.0199498404012767
+Hog_office_Corie,Hog,Office,11102.7,0.0021089831281349
+Hog_office_Cornell,Hog,Office,62385.0,0.0217738258093935
+Hog_office_Darline,Hog,Office,1561.2,0.0119129046967624
+Hog_office_Elizbeth,Hog,Office,8593.5,0.0017099863201094
+Hog_office_Elke,Hog,Office,9635.7,0.0200068399452804
+Hog_office_Elnora,Hog,Office,9770.3,5.699954400364797e-05
+Hog_office_Eloise,Hog,Office,11419.8,0.0014249886000911
+Hog_office_Elsy,Hog,Office,3698.2,0.0037619699042407
+Hog_office_Garrett,Hog,Office,28339.8,0.0199498404012767
+Hog_office_Joey,Hog,Office,31275.8,0.020063839489284
+Hog_office_Josefina,Hog,Office,14636.4,0.0017099863201094
+Hog_office_Judith,Hog,Office,18626.2,0.0199498404012767
+Hog_office_Lanell,Hog,Office,14209.1,0.0191518467852257
+Hog_office_Lavon,Hog,Office,1530.3,0.0199498404012767
+Hog_office_Leanne,Hog,Office,7646.1,0.020063839489284
+Hog_office_Lizzie,Hog,Office,10351.6,0.0127108983128134
+Hog_office_Mari,Hog,Office,6302.4,0.0200068399452804
+Hog_office_Marilyn,Hog,Office,5525.5,0.0002279981760145
+Hog_office_Marlena,Hog,Office,12239.5,0.0199498404012767
+Hog_office_Mary,Hog,Office,4931.0,0.0018809849521203
+Hog_office_Merilyn,Hog,Office,3446.3,0.0
+Hog_office_Migdalia,Hog,Office,6754.9,0.0013109895120839
+Hog_office_Mike,Hog,Office,5924.5,0.0007409940720474
+Hog_office_Miriam,Hog,Office,1418.5,0.0
+Hog_office_Myles,Hog,Office,7412.0,0.0199498404012767
+Hog_office_Nancie,Hog,Office,8348.1,0.0199498404012767
+Hog_office_Napoleon,Hog,Office,12365.4,0.0006269949840401
+Hog_office_Nia,Hog,Office,53614.4,0.0245098039215686
+Hog_office_Patrick,Hog,Office,964.8,0.0203488372093023
+Hog_office_Richelle,Hog,Office,9285.3,0.0199498404012767
+Hog_office_Roger,Hog,Office,9124.2,0.0046169630642954
+Hog_office_Sarah,Hog,Office,14150.2,0.0036479708162334
+Hog_office_Shawna,Hog,Office,18213.0,0.0199498404012767
+Hog_office_Shawnna,Hog,Office,27312.6,0.0107729138166894
+Hog_office_Sherrie,Hog,Office,8639.4,0.0199498404012767
+Hog_office_Shon,Hog,Office,7837.8,0.001766985864113
+Hog_office_Sonny,Hog,Office,5837.7,0.0266187870497036
+Hog_office_Sung,Hog,Office,3328.6,0.0335727314181486
+Hog_office_Sydney,Hog,Office,8094.7,0.0001139990880072
+Hog_office_Terry,Hog,Office,24854.9,0.0163018695850433
+Hog_office_Thomas,Hog,Office,2092.9,0.0199498404012767
+Hog_office_Valda,Hog,Office,5255.4,0.0199498404012767
+Hog_other_Lynette,Hog,Other,6021.0,0.0115709074327405
+Hog_other_Tobias,Hog,Other,2220.7,0.000968992248062
+Hog_parking_Antoinette,Hog,Parking,1949.7,0.0001709986320109
+Hog_parking_Bernardo,Hog,Parking,7796.3,0.0005699954400364
+Hog_parking_Cliff,Hog,Parking,9320.8,0.0031919744642042
+Hog_parking_Jean,Hog,Parking,16561.8,0.0199498404012767
+Hog_parking_Jeana,Hog,Parking,7782.7,0.0004559963520291
+Hog_parking_Marcus,Hog,Parking,25222.4,0.0001709986320109
+Hog_public_Brad,Hog,Public services,22066.1,0.001766985864113
+Hog_public_Crystal,Hog,Public services,27388.9,0.0039329685362517
+Hog_public_Gerard,Hog,Public services,7725.3,0.0
+Hog_public_Kevin,Hog,Public services,35416.6,0.0199498404012767
+Hog_science_Max,Hog,Technology/science,8310.7,0.0199498404012767
+Hog_services_Adrianna,Hog,Services,4696.4,0.0199498404012767
+Hog_services_Joe,Hog,Services,3904.5,0.0032489740082079
+Hog_warehouse_Louise,Hog,Warehouse/storage,6185.9,0.0064409484724122
+Hog_warehouse_Rosanna,Hog,Warehouse/storage,981.0,0.0280437756497948
+Lamb_assembly_Bertie,Lamb,Entertainment/public assembly,13908.0,0.0178978568171454
+Lamb_assembly_Cesar,Lamb,Entertainment/public assembly,1422.0,0.0
+Lamb_assembly_Cherie,Lamb,Entertainment/public assembly,4392.0,0.0
+Lamb_assembly_Corliss,Lamb,Entertainment/public assembly,2887.0,0.0
+Lamb_assembly_Delilah,Lamb,Entertainment/public assembly,2887.0,0.0199498404012767
+Lamb_assembly_Dorathy,Lamb,Entertainment/public assembly,815.0,0.0177268581851345
+Lamb_assembly_Dorothy,Lamb,Entertainment/public assembly,5960.0,0.0
+Lamb_assembly_Dudley,Lamb,Entertainment/public assembly,2588.0,0.0199498404012767
+Lamb_assembly_Elinor,Lamb,Entertainment/public assembly,4598.0,0.0199498404012767
+Lamb_assembly_Ethel,Lamb,Entertainment/public assembly,3854.0,0.0199498404012767
+Lamb_assembly_Eugenia,Lamb,Entertainment/public assembly,1187.0,0.0
+Lamb_assembly_Isa,Lamb,Entertainment/public assembly,690.0,0.0003419972640218
+Lamb_assembly_Jerry,Lamb,Entertainment/public assembly,1037.0,0.0199498404012767
+Lamb_assembly_Librada,Lamb,Entertainment/public assembly,2957.0,0.0199498404012767
+Lamb_assembly_Ossie,Lamb,Entertainment/public assembly,1119.0,0.0095759233926128
+Lamb_assembly_Queen,Lamb,Entertainment/public assembly,522.0,0.0074099407204742
+Lamb_assembly_Rosa,Lamb,Entertainment/public assembly,1132.0,0.0199498404012767
+Lamb_assembly_Steven,Lamb,Entertainment/public assembly,506.0,0.0199498404012767
+Lamb_assembly_Tawana,Lamb,Entertainment/public assembly,882.0,0.0
+Lamb_assembly_Walter,Lamb,Entertainment/public assembly,1460.0,0.0199498404012767
+Lamb_assembly_Zita,Lamb,Entertainment/public assembly,642.0,0.0199498404012767
+Lamb_education_Aldo,Lamb,Education,736.0,0.0199498404012767
+Lamb_education_Alina,Lamb,Education,1877.0,0.0199498404012767
+Lamb_education_Antonio,Lamb,Education,9516.0,0.0199498404012767
+Lamb_education_Armando,Lamb,Education,11200.9,0.0199498404012767
+Lamb_education_Augustine,Lamb,Education,2939.0,0.0199498404012767
+Lamb_education_Bettye,Lamb,Education,2692.0,0.0199498404012767
+Lamb_education_Carlton,Lamb,Education,3323.0,0.0199498404012767
+Lamb_education_Daniel,Lamb,Education,1432.0,0.0199498404012767
+Lamb_education_Darrel,Lamb,Education,11954.9,0.0199498404012767
+Lamb_education_Debby,Lamb,Education,2961.0,0.0199498404012767
+Lamb_education_Dolly,Lamb,Education,2154.0,0.0199498404012767
+Lamb_education_Dwayne,Lamb,Education,1391.0,0.0199498404012767
+Lamb_education_Eula,Lamb,Education,2927.0,0.0199498404012767
+Lamb_education_Faith,Lamb,Education,1597.0,0.0199498404012767
+Lamb_education_Felicia,Lamb,Education,2182.0,0.007922936616507
+Lamb_education_Felipe,Lamb,Education,9005.0,0.0011399908800729
+Lamb_education_Fred,Lamb,Education,2708.0,0.0199498404012767
+Lamb_education_Freddy,Lamb,Education,1205.0,0.0067259461924304
+Lamb_education_Gabrielle,Lamb,Education,2572.0,0.0199498404012767
+Lamb_education_Heidi,Lamb,Education,2164.0,0.0199498404012767
+Lamb_education_Hellen,Lamb,Education,1123.0,0.0199498404012767
+Lamb_education_Hilary,Lamb,Education,1281.0,0.0199498404012767
+Lamb_education_Hubert,Lamb,Education,1047.0,0.0199498404012767
+Lamb_education_Hui,Lamb,Education,3462.0,0.0199498404012767
+Lamb_education_Isabelle,Lamb,Education,2253.0,0.0
+Lamb_education_Junior,Lamb,Education,11285.0,0.0199498404012767
+Lamb_education_Kasha,Lamb,Education,2335.0,0.0199498404012767
+Lamb_education_Kayla,Lamb,Education,2418.0,0.0199498404012767
+Lamb_education_Lawrence,Lamb,Education,2143.0,0.0199498404012767
+Lamb_education_Lazaro,Lamb,Education,8866.0,0.0019949840401276
+Lamb_education_Luz,Lamb,Education,14474.9,0.0199498404012767
+Lamb_education_Marc,Lamb,Education,811.0,0.0199498404012767
+Lamb_education_Marty,Lamb,Education,1201.0,0.0199498404012767
+Lamb_education_Maxwell,Lamb,Education,2635.0,0.0199498404012767
+Lamb_education_Mckenzie,Lamb,Education,11710.0,0.0199498404012767
+Lamb_education_Moses,Lamb,Education,1295.0,0.0199498404012767
+Lamb_education_Nathan,Lamb,Education,2937.0,0.0199498404012767
+Lamb_education_Nichol,Lamb,Education,4373.0,0.0199498404012767
+Lamb_education_Norris,Lamb,Education,3211.0,0.0199498404012767
+Lamb_education_Patsy,Lamb,Education,2991.0,0.0181828545371637
+Lamb_education_Phil,Lamb,Education,1014.0,0.0199498404012767
+Lamb_education_Renae,Lamb,Education,6993.0,0.0230278157774737
+Lamb_education_Ruben,Lamb,Education,1578.0,0.0073529411764705
+Lamb_education_Sabrina,Lamb,Education,1065.0,0.0199498404012767
+Lamb_education_Salvador,Lamb,Education,2570.0,0.0199498404012767
+Lamb_education_Sara,Lamb,Education,8711.0,0.0199498404012767
+Lamb_education_Stefan,Lamb,Education,2151.0,0.0199498404012767
+Lamb_education_Sunny,Lamb,Education,1691.0,0.0199498404012767
+Lamb_education_Sylvester,Lamb,Education,2132.0,0.0199498404012767
+Lamb_education_Terina,Lamb,Education,14868.0,0.0001139990880072
+Lamb_education_Traci,Lamb,Education,1374.0,0.0199498404012767
+Lamb_education_Vaughn,Lamb,Education,2619.0,0.0199498404012767
+Lamb_education_Wanda,Lamb,Education,1086.0,0.0199498404012767
+Lamb_education_Wilbert,Lamb,Education,2215.0,0.0199498404012767
+Lamb_education_Williams,Lamb,Education,8255.0,0.0199498404012767
+Lamb_food_Sylvia,Lamb,Food sales and service,3280.0,0.0199498404012767
+Lamb_health_Ken,Lamb,Healthcare,1716.0,0.0
+Lamb_industrial_Carla,Lamb,Manufacturing/industrial,8426.0,0.0
+Lamb_industrial_Enrique,Lamb,Manufacturing/industrial,358.0,0.0199498404012767
+Lamb_industrial_Venessa,Lamb,Manufacturing/industrial,588.0,0.0
+Lamb_lodging_Harley,Lamb,Lodging/residential,1587.0,0.015218878248974
+Lamb_office_Bertha,Lamb,Office,5336.0,0.0199498404012767
+Lamb_office_Caitlin,Lamb,Office,3365.0,0.0199498404012767
+Lamb_office_Callie,Lamb,Office,689.0,0.0
+Lamb_office_Gerardo,Lamb,Office,4859.0,0.0070679434564523
+Lamb_office_Maggie,Lamb,Office,1134.0,0.0199498404012767
+Lamb_office_Raymond,Lamb,Office,1805.0,0.0018239854081167
+Lamb_office_Stefani,Lamb,Office,1063.0,0.0
+Lamb_office_Velma,Lamb,Office,14165.0,0.0
+Lamb_other_Katharina,Lamb,Other,536.0,0.0009119927040583
+Lamb_other_Minerva,Lamb,Other,522.0,0.0
+Lamb_public_Bradly,Lamb,Public services,1892.0,0.0
+Lamb_public_Gracie,Lamb,Public services,915.0,0.0
+Lamb_public_Nyla,Lamb,Public services,657.0,0.0
+Lamb_public_Vania,Lamb,Public services,4032.0,0.0001139990880072
+Lamb_warehouse_Allan,Lamb,Warehouse/storage,1457.0,0.0
+Moose_education_Abbie,Moose,Education,45000.0,0.0020519835841313
+Moose_education_Diane,Moose,Education,16999.9,0.0356247150022799
+Moose_education_Gladys,Moose,Education,67999.9,0.0051869585043319
+Moose_education_Lori,Moose,Education,14000.0,0.0051869585043319
+Moose_education_Maria,Moose,Education,35999.9,0.0053579571363429
+Moose_education_Marina,Moose,Education,6000.0,0.001937984496124
+Moose_education_Marlon,Moose,Education,21000.0,0.001937984496124
+Moose_education_Rene,Moose,Education,37999.9,0.0018809849521203
+Moose_education_Ricardo,Moose,Education,14000.0,0.0
+Mouse_health_Buddy,Mouse,Healthcare,1749.0,0.0233698130414956
+Mouse_health_Ileana,Mouse,Healthcare,5399.0,0.0107729138166894
+Mouse_health_Justin,Mouse,Healthcare,17735.0,0.0199498404012767
+Mouse_health_Modesto,Mouse,Healthcare,17993.0,0.0002279981760145
+Mouse_lodging_Vicente,Mouse,Lodging/residential,3489.0,0.0
+Mouse_science_Micheal,Mouse,Technology/science,5931.0,0.0199498404012767
+Panther_assembly_David,Panther,Entertainment/public assembly,2503.2,0.0361947104423164
+Panther_assembly_Denice,Panther,Entertainment/public assembly,34445.9,0.0006269949840401
+Panther_assembly_Gwyneth,Panther,Entertainment/public assembly,7109.6,0.0205198358413132
+Panther_assembly_Pamella,Panther,Entertainment/public assembly,7556.5,0.0206338349293205
+Panther_education_Alecia,Panther,Education,9805.4,0.0007409940720474
+Panther_education_Annetta,Panther,Education,9232.7,0.0008549931600547
+Panther_education_Diann,Panther,Education,2200.4,0.0006839945280437
+Panther_education_Edna,Panther,Education,9896.3,0.000968992248062
+Panther_education_Emily,Panther,Education,6326.1,0.0015389876880984
+Panther_education_Enriqueta,Panther,Education,7084.5,0.0027929776561787
+Panther_education_Genevieve,Panther,Education,12159.6,0.041609667122663
+Panther_education_Gina,Panther,Education,10833.1,0.0006839945280437
+Panther_education_Ivan,Panther,Education,5751.1,0.0021659826721386
+Panther_education_Janis,Panther,Education,1015.6,0.000797993616051
+Panther_education_Jerome,Panther,Education,11974.0,0.0205198358413132
+Panther_education_Misty,Panther,Education,252.7,0.0011399908800729
+Panther_education_Mohammad,Panther,Education,10244.6,0.0006839945280437
+Panther_education_Neal,Panther,Education,7578.7,0.0005699954400364
+Panther_education_Rosalie,Panther,Education,690.5,0.0011399908800729
+Panther_education_Scarlett,Panther,Education,2737.8,0.001766985864113
+Panther_education_Shelton,Panther,Education,5649.3,0.0206338349293205
+Panther_education_Sophia,Panther,Education,4559.0,0.0205198358413132
+Panther_education_Vincent,Panther,Education,11248.1,0.0006839945280437
+Panther_education_Violet,Panther,Education,730.9,0.0206338349293205
+Panther_education_Zelda,Panther,Education,7519.8,0.0006839945280437
+Panther_lodging_Alita,Panther,Lodging/residential,5582.4,0.0006269949840401
+Panther_lodging_Anastasia,Panther,Lodging/residential,2272.0,0.0006839945280437
+Panther_lodging_Awilda,Panther,Lodging/residential,5499.9,0.0006839945280437
+Panther_lodging_Blaine,Panther,Lodging/residential,3594.0,0.0006839945280437
+Panther_lodging_Cornelia,Panther,Lodging/residential,4935.9,0.0006269949840401
+Panther_lodging_Dianna,Panther,Lodging/residential,2272.0,0.0006839945280437
+Panther_lodging_Edison,Panther,Lodging/residential,6072.0,0.0006269949840401
+Panther_lodging_Edmond,Panther,Lodging/residential,4935.9,0.0006269949840401
+Panther_lodging_Else,Panther,Lodging/residential,3459.8,0.0038189694482444
+Panther_lodging_Fausto,Panther,Lodging/residential,3459.8,0.0005699954400364
+Panther_lodging_Floyd,Panther,Lodging/residential,3969.8,0.0006269949840401
+Panther_lodging_Gale,Panther,Lodging/residential,5499.9,0.0205768353853169
+Panther_lodging_Hattie,Panther,Lodging/residential,3594.0,0.0006839945280437
+Panther_lodging_Kara,Panther,Lodging/residential,18667.3,0.0206338349293205
+Panther_lodging_Kirk,Panther,Lodging/residential,18667.3,0.0206338349293205
+Panther_lodging_Myrtle,Panther,Lodging/residential,2272.0,0.0006839945280437
+Panther_lodging_Russell,Panther,Lodging/residential,2594.4,0.0005699954400364
+Panther_lodging_Teresita,Panther,Lodging/residential,3866.3,0.0006839945280437
+Panther_office_Antonette,Panther,Office,1752.2,0.0007409940720474
+Panther_office_Brent,Panther,Office,998.1,0.0280437756497948
+Panther_office_Catherine,Panther,Office,2504.0,0.0006839945280437
+Panther_office_Christian,Panther,Office,1553.9,0.0006839945280437
+Panther_office_Christin,Panther,Office,1474.9,0.0205768353853169
+Panther_office_Graham,Panther,Office,7799.9,0.0087209302325581
+Panther_office_Hannah,Panther,Office,375.1,0.0011399908800729
+Panther_office_Jeane,Panther,Office,654.3,0.0006269949840401
+Panther_office_Jesus,Panther,Office,9595.6,0.0006269949840401
+Panther_office_Karla,Panther,Office,2508.4,0.0006269949840401
+Panther_office_Kristen,Panther,Office,8719.9,0.0006269949840401
+Panther_office_Larry,Panther,Office,1738.9,0.0006839945280437
+Panther_office_Lauretta,Panther,Office,3366.8,0.0205768353853169
+Panther_office_Lavinia,Panther,Office,1001.4,0.0009119927040583
+Panther_office_Lois,Panther,Office,1186.3,0.0006839945280437
+Panther_office_Patti,Panther,Office,14503.2,0.0006839945280437
+Panther_office_Taryn,Panther,Office,6003.3,0.0006839945280437
+Panther_other_Lucina,Panther,Other,21043.1,0.0344277245782033
+Panther_other_Lula,Panther,Other,192.3,0.0006839945280437
+Panther_other_Tyrone,Panther,Other,889.0,0.0812243502051983
+Panther_parking_Adela,Panther,Parking,36012.7,0.0006269949840401
+Panther_parking_Alaina,Panther,Parking,36012.7,0.0006839945280437
+Panther_parking_Asia,Panther,Parking,36012.7,0.0006269949840401
+Panther_parking_Charlene,Panther,Parking,45284.0,0.0006839945280437
+Panther_parking_Jody,Panther,Parking,36012.7,0.0026219790241678
+Panther_parking_Lorriane,Panther,Parking,36012.7,0.0006269949840401
+Panther_retail_Gilbert,Panther,Retail,1421.8,0.0006839945280437
+Panther_retail_Lester,Panther,Retail,840.3,0.0034769721842225
+Panther_retail_Rachel,Panther,Retail,26.3,0.0177838577291381
+Panther_retail_Romeo,Panther,Retail,15027.5,0.0205198358413132
+Peacock_assembly_Dena,Peacock,Entertainment/public assembly,10065.0,0.0022229822161422
+Peacock_assembly_Socorro,Peacock,Entertainment/public assembly,4880.6,0.0006839945280437
+Peacock_education_Anita,Peacock,Education,1255.3,0.0022799817601459
+Peacock_education_Dustin,Peacock,Education,7462.4,0.0022799817601459
+Peacock_education_Forest,Peacock,Education,7178.0,0.0023939808481532
+Peacock_education_Gilberto,Peacock,Education,23225.8,0.000968992248062
+Peacock_education_Joshua,Peacock,Education,7054.0,0.0053009575923392
+Peacock_education_Lyle,Peacock,Education,17727.5,0.0005699954400364
+Peacock_education_Ophelia,Peacock,Education,11226.0,0.0007409940720474
+Peacock_education_Pasquale,Peacock,Education,3343.6,0.0021659826721386
+Peacock_education_Patience,Peacock,Education,2836.4,0.000797993616051
+Peacock_education_Yolanda,Peacock,Education,3675.1,0.0002279981760145
+Peacock_lodging_Francesca,Peacock,Lodging/residential,3338.6,0.0005699954400364
+Peacock_lodging_Jamaal,Peacock,Lodging/residential,25900.9,0.0006269949840401
+Peacock_lodging_James,Peacock,Lodging/residential,7702.7,0.0041609667122663
+Peacock_lodging_Lou,Peacock,Lodging/residential,11895.7,0.0005699954400364
+Peacock_lodging_Mathew,Peacock,Lodging/residential,8669.1,0.0022229822161422
+Peacock_lodging_Matthew,Peacock,Lodging/residential,8686.4,0.0005699954400364
+Peacock_lodging_Sergio,Peacock,Lodging/residential,10498.0,0.0005699954400364
+Peacock_office_Burl,Peacock,Office,1661.0,0.0005129958960328
+Peacock_office_Dara,Peacock,Office,4644.2,0.0021659826721386
+Peacock_office_Julian,Peacock,Office,3913.9,0.0006269949840401
+Peacock_office_Norman,Peacock,Office,3044.1,0.0012539899680802
+Peacock_public_Kelvin,Peacock,Public services,37324.1,0.0006269949840401
+Rat_assembly_Adolfo,Rat,Entertainment/public assembly,1482.7,0.0031919744642042
+Rat_assembly_Alex,Rat,Entertainment/public assembly,129.7,0.0158458732330141
+Rat_assembly_Aubrey,Rat,Entertainment/public assembly,570.3,0.0049019607843137
+Rat_assembly_Cristina,Rat,Entertainment/public assembly,1176.2,0.0030779753761969
+Rat_assembly_Damaris,Rat,Entertainment/public assembly,1495.6,0.0043889648882808
+Rat_assembly_Deandre,Rat,Entertainment/public assembly,1106.5,0.0029639762881896
+Rat_assembly_Dovie,Rat,Entertainment/public assembly,1481.8,0.0215458276333789
+Rat_assembly_Erwin,Rat,Entertainment/public assembly,218.0,0.0228568171454628
+Rat_assembly_Ezequiel,Rat,Entertainment/public assembly,1385.5,0.0015959872321021
+Rat_assembly_Frieda,Rat,Entertainment/public assembly,3413.6,0.0043319653442772
+Rat_assembly_Gerald,Rat,Entertainment/public assembly,615.5,0.045656634746922
+Rat_assembly_Horace,Rat,Entertainment/public assembly,426.3,0.0063269493844049
+Rat_assembly_Ida,Rat,Entertainment/public assembly,1378.9,0.0068399452804377
+Rat_assembly_Jamie,Rat,Entertainment/public assembly,1047.4,0.023141814865481
+Rat_assembly_Jannie,Rat,Entertainment/public assembly,18051.1,0.0242248062015503
+Rat_assembly_Kelley,Rat,Entertainment/public assembly,83.4,0.0215458276333789
+Rat_assembly_Kristine,Rat,Entertainment/public assembly,3673.5,0.0410396716826265
+Rat_assembly_Kristy,Rat,Entertainment/public assembly,1082.4,0.0215458276333789
+Rat_assembly_Lillie,Rat,Entertainment/public assembly,171.2,0.0215458276333789
+Rat_assembly_Michel,Rat,Entertainment/public assembly,713.0,0.0215458276333789
+Rat_assembly_Monica,Rat,Entertainment/public assembly,4231.5,0.0056429548563611
+Rat_assembly_Pam,Rat,Entertainment/public assembly,516.0,0.0215458276333789
+Rat_assembly_Rosemarie,Rat,Entertainment/public assembly,465.7,0.0056429548563611
+Rat_assembly_Ruth,Rat,Entertainment/public assembly,903.6,0.0060419516643866
+Rat_assembly_Silvia,Rat,Entertainment/public assembly,172.6,0.0228568171454628
+Rat_assembly_Suzanne,Rat,Entertainment/public assembly,182.3,0.0043319653442772
+Rat_assembly_Teodoro,Rat,Entertainment/public assembly,1645.2,0.0351117191062471
+Rat_assembly_Trudy,Rat,Entertainment/public assembly,1917.9,0.016016871865025
+Rat_education_Adrian,Rat,Education,5956.3,0.0056999544003647
+Rat_education_Alfonso,Rat,Education,7900.4,0.0043319653442772
+Rat_education_Alfred,Rat,Education,19230.9,0.0227428180574555
+Rat_education_Barney,Rat,Education,7200.0,0.0106589147286821
+Rat_education_Beverly,Rat,Education,36603.8,0.0018239854081167
+Rat_education_Brett,Rat,Education,10126.4,0.002906976744186
+Rat_education_Bryant,Rat,Education,6466.0,0.0053009575923392
+Rat_education_Calvin,Rat,Education,5304.8,0.0015959872321021
+Rat_education_Carmela,Rat,Education,4457.9,0.0044459644322845
+Rat_education_Cinthia,Rat,Education,6438.2,0.0228568171454628
+Rat_education_Conrad,Rat,Education,33073.5,0.0684564523483812
+Rat_education_Dana,Rat,Education,6577.5,0.0016529867761057
+Rat_education_Davis,Rat,Education,8092.5,0.0083219334245326
+Rat_education_Debra,Rat,Education,4784.5,0.0060989512083903
+Rat_education_Dreama,Rat,Education,9801.3,0.0224008207934336
+Rat_education_Earl,Rat,Education,7051.3,0.0056999544003647
+Rat_education_Earnest,Rat,Education,5564.9,0.0066689466484268
+Rat_education_Elisa,Rat,Education,3994.8,0.0092339261285909
+Rat_education_Elsie,Rat,Education,34978.6,0.0215458276333789
+Rat_education_Esther,Rat,Education,6466.0,0.0043319653442772
+Rat_education_Fernando,Rat,Education,5472.7,0.0043319653442772
+Rat_education_Guillermo,Rat,Education,7404.4,0.0045599635202918
+Rat_education_Imelda,Rat,Education,3669.7,0.0229138166894664
+Rat_education_Jena,Rat,Education,3804.4,0.0061559507523939
+Rat_education_Jesse,Rat,Education,3839.6,0.0060419516643866
+Rat_education_Kathryn,Rat,Education,30213.6,0.0001709986320109
+Rat_education_Keith,Rat,Education,9420.4,0.0016529867761057
+Rat_education_Leonardo,Rat,Education,4385.0,0.0351687186502508
+Rat_education_Liz,Rat,Education,6447.5,0.0082079343365253
+Rat_education_Lonnie,Rat,Education,4645.2,0.0186958504331965
+Rat_education_Marcos,Rat,Education,8398.4,0.0143638850889192
+Rat_education_Marianna,Rat,Education,5936.5,0.0186388508891928
+Rat_education_Maricela,Rat,Education,6466.0,0.0277587779297765
+Rat_education_Marvin,Rat,Education,5518.4,0.0056999544003647
+Rat_education_Milagros,Rat,Education,9262.4,0.0261627906976744
+Rat_education_Mona,Rat,Education,4923.9,0.005813953488372
+Rat_education_Morton,Rat,Education,14409.3,0.0029639762881896
+Rat_education_Mose,Rat,Education,10219.3,0.0029639762881896
+Rat_education_Nellie,Rat,Education,26217.2,0.0022229822161422
+Rat_education_Nona,Rat,Education,25204.6,0.005015959872321
+Rat_education_Nydia,Rat,Education,7785.3,0.0108299133606931
+Rat_education_Pat,Rat,Education,13461.6,0.0328887368901048
+Rat_education_Paula,Rat,Education,7200.0,0.011171910624715
+Rat_education_Rogelio,Rat,Education,5834.3,0.0115139078887368
+Rat_education_Rosalyn,Rat,Education,6038.7,0.0030209758321933
+Rat_education_Royal,Rat,Education,7218.6,0.0029639762881896
+Rat_education_Salvatore,Rat,Education,4551.7,0.0029639762881896
+Rat_education_Shellie,Rat,Education,5778.6,0.0043319653442772
+Rat_education_Sina,Rat,Education,8203.3,0.0056999544003647
+Rat_education_Stuart,Rat,Education,7636.6,0.005015959872321
+Rat_education_Tania,Rat,Education,21832.2,0.0061559507523939
+Rat_education_Terese,Rat,Education,16722.5,0.0039329685362517
+Rat_education_Theo,Rat,Education,26830.4,0.0001709986320109
+Rat_education_Tim,Rat,Education,4412.9,0.0044459644322845
+Rat_education_Tristan,Rat,Education,10228.6,0.111548107615139
+Rat_education_Ulrike,Rat,Education,4318.5,0.0023369813041495
+Rat_education_Verna,Rat,Education,6187.3,0.0117989056087551
+Rat_education_Vicky,Rat,Education,18004.6,0.0348267213862289
+Rat_education_Willie,Rat,Education,9680.5,0.0043319653442772
+Rat_education_Wilmer,Rat,Education,6150.2,0.005813953488372
+Rat_education_Winnie,Rat,Education,5499.9,0.0099749202006383
+Rat_education_Yu,Rat,Education,2034.9,0.0236548107615139
+Rat_education_Zina,Rat,Education,5304.8,0.0269037847697218
+Rat_education_Zoe,Rat,Education,6447.5,0.0029639762881896
+Rat_health_Gaye,Rat,Healthcare,2220.7,0.0146488828089375
+Rat_health_Guy,Rat,Healthcare,76141.2,0.0096899224806201
+Rat_health_Mildred,Rat,Healthcare,911.7,0.0107729138166894
+Rat_health_Rosaria,Rat,Healthcare,1393.5,0.0029639762881896
+Rat_lodging_Ben,Rat,Lodging/residential,32516.0,0.0114569083447332
+Rat_lodging_Christine,Rat,Lodging/residential,2906.3,0.0029639762881896
+Rat_lodging_Jeannette,Rat,Lodging/residential,464.5,0.001766985864113
+Rat_lodging_Lakisha,Rat,Lodging/residential,673.5,0.0255357957136342
+Rat_lodging_Lorenzo,Rat,Lodging/residential,239.9,0.0242248062015503
+Rat_lodging_Lucille,Rat,Lodging/residential,205.3,0.0238828089375285
+Rat_lodging_Marguerite,Rat,Lodging/residential,1703.8,0.0116279069767441
+Rat_lodging_Marion,Rat,Lodging/residential,1105.5,0.0141928864569083
+Rat_lodging_Ted,Rat,Lodging/residential,185.8,0.0043889648882808
+Rat_office_Adele,Rat,Office,37904.4,0.0015389876880984
+Rat_office_Annis,Rat,Office,594.6,0.0228568171454628
+Rat_office_Arron,Rat,Office,3716.1,0.0108869129046967
+Rat_office_Avis,Rat,Office,44099.2,0.0201778385772913
+Rat_office_Colby,Rat,Office,79000.4,0.0131668946648426
+Rat_office_Craig,Rat,Office,9754.8,0.0070679434564523
+Rat_office_Jacinta,Rat,Office,2835.9,0.0057569539443684
+Rat_office_Jamal,Rat,Office,27406.4,0.0002849977200182
+Rat_office_Jeannie,Rat,Office,1495.6,0.0054719562243502
+Rat_office_Jessica,Rat,Office,30542.8,0.0133378932968536
+Rat_office_Lora,Rat,Office,21274.8,0.0015389876880984
+Rat_office_Mei,Rat,Office,743.2,0.0222868217054263
+Rat_office_Olivia,Rat,Office,2564.1,0.0029639762881896
+Rat_office_Randy,Rat,Office,5779.0,0.0043319653442772
+Rat_other_Daphne,Rat,Other,10431.4,0.0102599179206566
+Rat_other_Lan,Rat,Other,999.8,0.0227998176014591
+Rat_parking_Ronnie,Rat,Parking,163.5,0.0096899224806201
+Rat_public_Allie,Rat,Public services,810.7,0.0015959872321021
+Rat_public_Amber,Rat,Public services,1985.2,0.0127108983128134
+Rat_public_Angelina,Rat,Public services,1794.4,0.0043319653442772
+Rat_public_Berry,Rat,Public services,4083.6,0.0029639762881896
+Rat_public_Bronwyn,Rat,Public services,51583.7,0.0195508435932512
+Rat_public_Carole,Rat,Public services,923.5,0.0060419516643866
+Rat_public_Chrissy,Rat,Public services,2043.9,0.0230848153214774
+Rat_public_Clyde,Rat,Public services,1478.4,0.0043319653442772
+Rat_public_Courtney,Rat,Public services,1665.5,0.0242248062015503
+Rat_public_Dalia,Rat,Public services,8420.3,0.0043319653442772
+Rat_public_Damon,Rat,Public services,1228.5,0.0056429548563611
+Rat_public_Deidre,Rat,Public services,657.7,0.0015959872321021
+Rat_public_Dexter,Rat,Public services,718.3,0.0056999544003647
+Rat_public_Duane,Rat,Public services,10431.4,0.0216028271773825
+Rat_public_Emilee,Rat,Public services,2090.3,0.0071249430004559
+Rat_public_Fern,Rat,Public services,3274.0,0.011000911992704
+Rat_public_Frank,Rat,Public services,425.6,0.0268467852257181
+Rat_public_Frederick,Rat,Public services,1312.3,0.0051869585043319
+Rat_public_Helena,Rat,Public services,1184.9,0.0064409484724122
+Rat_public_Hortencia,Rat,Public services,13378.0,0.0043319653442772
+Rat_public_Isabel,Rat,Public services,1540.0,0.0029639762881896
+Rat_public_Jason,Rat,Public services,3021.9,0.0029639762881896
+Rat_public_Joann,Rat,Public services,597.5,0.0015959872321021
+Rat_public_Johnny,Rat,Public services,709.4,0.0029639762881896
+Rat_public_Josiah,Rat,Public services,4274.2,0.0029639762881896
+Rat_public_Julieann,Rat,Public services,402.8,0.0215458276333789
+Rat_public_Kathleen,Rat,Public services,1114.8,0.022172822617419
+Rat_public_Kelle,Rat,Public services,1868.3,0.0029639762881896
+Rat_public_Kelly,Rat,Public services,982.6,0.0056429548563611
+Rat_public_Kermit,Rat,Public services,2322.6,0.0276447788417692
+Rat_public_Kimber,Rat,Public services,9587.6,0.0002279981760145
+Rat_public_Laura,Rat,Public services,1184.5,0.0299817601459188
+Rat_public_Laverne,Rat,Public services,1108.7,0.001937984496124
+Rat_public_Leo,Rat,Public services,1217.0,0.0015959872321021
+Rat_public_Loretta,Rat,Public services,4087.0,0.0116279069767441
+Rat_public_Lynda,Rat,Public services,467.6,0.0029639762881896
+Rat_public_Mabel,Rat,Public services,4189.7,0.0070679434564523
+Rat_public_Marcellus,Rat,Public services,6336.3,0.0049019607843137
+Rat_public_Margart,Rat,Public services,2043.9,0.0033629730962152
+Rat_public_Mark,Rat,Public services,303.5,0.0015959872321021
+Rat_public_Michelle,Rat,Public services,3254.7,0.0228568171454628
+Rat_public_Nell,Rat,Public services,4754.4,0.0215458276333789
+Rat_public_Nelson,Rat,Public services,1486.4,0.0043319653442772
+Rat_public_Ramon,Rat,Public services,2043.9,0.0030209758321933
+Rat_public_Roberta,Rat,Public services,1010.1,0.0043319653442772
+Rat_public_Sade,Rat,Public services,2006.7,0.0056999544003647
+Rat_public_Sana,Rat,Public services,37161.2,0.053579571363429
+Rat_public_Sean,Rat,Public services,7297.5,0.0046739626082991
+Rat_public_Shanta,Rat,Public services,1161.8,0.0086639306885544
+Rat_public_Stacey,Rat,Public services,8297.6,0.0228568171454628
+Rat_public_Stella,Rat,Public services,3396.7,0.0029639762881896
+Rat_public_Sue,Rat,Public services,1765.2,0.0034199726402188
+Rat_public_Tammara,Rat,Public services,457.5,0.0215458276333789
+Rat_public_Tamra,Rat,Public services,872.5,0.0043319653442772
+Rat_public_Tommy,Rat,Public services,857.1,0.0043319653442772
+Rat_public_Tricia,Rat,Public services,558.3,0.0016529867761057
+Rat_public_Vickie,Rat,Public services,836.1,0.0228568171454628
+Rat_religion_Kathy,Rat,Religious worship,929.0,0.0031349749202006
+Rat_retail_Jeffrey,Rat,Retail,1532.9,0.0214888280893752
+Rat_warehouse_Doretta,Rat,Warehouse/storage,10454.9,0.0024509803921568
+Rat_warehouse_Eloisa,Rat,Warehouse/storage,18843.4,0.0017099863201094
+Rat_warehouse_Maegan,Rat,Warehouse/storage,1378.6,0.0505585955312357
+Rat_warehouse_Shari,Rat,Warehouse/storage,2537.9,0.0056999544003647
+Robin_education_Audrea,Robin,Education,2584.0,0.00484496124031
+Robin_education_Billi,Robin,Education,3560.0,0.0199498404012767
+Robin_education_Cecilia,Robin,Education,1439.0,0.0016529867761057
+Robin_education_Della,Robin,Education,499.3,0.0199498404012767
+Robin_education_Derick,Robin,Education,13965.0,0.0199498404012767
+Robin_education_Jasper,Robin,Education,3462.0,0.0199498404012767
+Robin_education_Julius,Robin,Education,12850.0,0.0199498404012767
+Robin_education_Karyl,Robin,Education,2992.0,0.0
+Robin_education_Lashandra,Robin,Education,9061.0,0.0199498404012767
+Robin_education_Lizbeth,Robin,Education,2001.0,0.0120839033287733
+Robin_education_Madeline,Robin,Education,9335.0,0.0002849977200182
+Robin_education_Margarito,Robin,Education,8468.0,0.00484496124031
+Robin_education_Megan,Robin,Education,7579.0,0.0024509803921568
+Robin_education_So,Robin,Education,12051.0,0.0022799817601459
+Robin_education_Takako,Robin,Education,1561.0,0.0199498404012767
+Robin_education_Terrance,Robin,Education,7714.9,0.0092339261285909
+Robin_lodging_Armand,Robin,Lodging/residential,5246.0,0.0002849977200182
+Robin_lodging_Celia,Robin,Lodging/residential,7721.0,0.0027929776561787
+Robin_lodging_Donna,Robin,Lodging/residential,2515.0,0.0002849977200182
+Robin_lodging_Dorthy,Robin,Lodging/residential,5842.9,0.0074099407204742
+Robin_lodging_Elmer,Robin,Lodging/residential,9565.0,0.0066689466484268
+Robin_lodging_Janie,Robin,Lodging/residential,6193.0,0.0
+Robin_lodging_Oliva,Robin,Lodging/residential,6013.0,0.0001139990880072
+Robin_office_Addie,Robin,Office,1495.0,0.0032489740082079
+Robin_office_Adolph,Robin,Office,1321.0,5.699954400364797e-05
+Robin_office_Antonina,Robin,Office,6099.7,0.0199498404012767
+Robin_office_Dina,Robin,Office,4213.0,0.0012539899680802
+Robin_office_Gayle,Robin,Office,4161.0,0.0
+Robin_office_Lindsay,Robin,Office,5358.0,0.0
+Robin_office_Maryann,Robin,Office,3201.0,0.0199498404012767
+Robin_office_Sammie,Robin,Office,4802.0,0.0
+Robin_office_Saul,Robin,Office,2937.0,0.0105449156406748
+Robin_office_Serena,Robin,Office,2833.1,0.0043889648882808
+Robin_office_Soledad,Robin,Office,957.0,0.0070679434564523
+Robin_office_Victor,Robin,Office,3724.0,0.0
+Robin_office_Wai,Robin,Office,16221.0,0.0
+Robin_public_Cami,Robin,Public services,5261.0,0.0
+Robin_public_Carolina,Robin,Public services,10984.0,0.0
+Shrew_office_Doris,Shrew,Office,22568.9,0.0
+Shrew_office_Doug,Shrew,Office,5630.0,0.0
+Shrew_office_Katherine,Shrew,Office,3410.0,0.0
+Shrew_office_Kenneth,Shrew,Office,1719.0,0.0
+Shrew_office_Lin,Shrew,Office,13995.0,0.0
+Shrew_office_Nora,Shrew,Office,10203.0,0.0
+Shrew_office_Rose,Shrew,Office,1058.0,0.0
+Wolf_assembly_Elaine,Wolf,Entertainment/public assembly,6671.0,0.0419516643866849
+Wolf_education_Anisa,Wolf,Education,11008.0,0.0005699954400364
+Wolf_education_Arnulfo,Wolf,Education,5184.0,5.699954400364797e-05
+Wolf_education_Bobby,Wolf,Education,10494.0,0.0122549019607843
+Wolf_education_Cheryl,Wolf,Education,25605.0,0.0200068399452804
+Wolf_education_Clarissa,Wolf,Education,6778.0,0.0049019607843137
+Wolf_education_Cody,Wolf,Education,2639.0,0.0201778385772913
+Wolf_education_Dolores,Wolf,Education,6117.0,0.0200068399452804
+Wolf_education_Dorris,Wolf,Education,11678.0,0.0001709986320109
+Wolf_education_Joaquin,Wolf,Education,2450.0,0.0003989968080255
+Wolf_education_Josefa,Wolf,Education,750.0,0.0200068399452804
+Wolf_education_Katie,Wolf,Education,2803.0,0.0200068399452804
+Wolf_education_Miguel,Wolf,Education,5403.0,0.0200068399452804
+Wolf_education_Tammie,Wolf,Education,7836.0,0.020063839489284
+Wolf_education_Tori,Wolf,Education,19044.9,0.0001709986320109
+Wolf_office_Cary,Wolf,Office,11795.0,0.0010259917920656
+Wolf_office_Darleen,Wolf,Office,5036.0,0.0200068399452804
+Wolf_office_Emanuel,Wolf,Office,2005.0,0.0200068399452804
+Wolf_office_Haydee,Wolf,Office,1129.0,0.0200068399452804
+Wolf_office_Joana,Wolf,Office,1355.0,0.0001709986320109
+Wolf_office_Nadia,Wolf,Office,2745.0,0.0201208390332877
+Wolf_office_Rochelle,Wolf,Office,3115.0,0.0201208390332877
+Wolf_public_Norma,Wolf,Public services,23500.0,0.0002849977200182
+Wolf_retail_Harriett,Wolf,Retail,4108.0,0.000797993616051
+Wolf_retail_Marcella,Wolf,Retail,363.0,0.00906292749658
+Wolf_science_Alfreda,Wolf,Technology/science,914.0,0.0005129958960328

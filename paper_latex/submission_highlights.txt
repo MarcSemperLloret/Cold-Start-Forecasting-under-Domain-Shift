@@ -1,0 +1,7 @@
+Highlights
+
+- Shows metadata-induced graph priors are useful only conditionally.
+- Finds no robust day-zero graph gain over metadata-only baselines under shift.
+- Uses a reliability gate to reduce graph negative transfer from 48.3% to 9.1%.
+- Diagnoses hidden building offsets that metadata graphs do not predict reliably.
+- Shows one day of local calibration removes 46--51% of BDG2 cold-start error.

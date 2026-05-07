@@ -1,0 +1,53 @@
+Forecasting for a newly deployed entity is a general inductive learning problem. The model is trained on entities with historical observations, then must predict for a target entity whose metadata and exogenous covariates are known but whose target series is initially unavailable. Building energy forecasting is a useful testbed for this problem: new buildings enter a portfolio, meters are replaced, data pipelines are restarted, and forecasting systems are often expected to produce useful predictions immediately. The question is not simply which forecaster is strongest after local history exists, but which information source can support prediction before the target system has been observed.
+
+A natural response is to transfer information from similar buildings. Static metadata such as primary use, site, floor area, construction year, and climate defines a similarity space over buildings. A metadata-induced graph can then connect a new building to nearby historical buildings, and a graph neural network can propagate information from those neighbors. This hypothesis is appealing because it turns cold-start forecasting into an inductive graph learning problem. It is also risky: graph priors should help only when metadata neighborhoods encode the hidden factors that determine target behavior.
+
+This paper evaluates that hypothesis under strict inductive protocols and domain shift, then turns the result into a deployment rule. We ask: how much cold-start error can be recovered from metadata priors and metadata graphs, when should graph propagation be trusted, and how much requires observing the local entity? The distinction matters beyond this application. If metadata graphs solve the main bottleneck, then day-zero deployment can rely on better graph construction and message passing. If the dominant error mode is instead an idiosyncratic local offset, then graph priors should be optional, reliability-gated tools for controlling negative transfer rather than default replacements for metadata models. The paper is therefore organized around a deployment sequence: first test the graph prior, then gate it by reliability, then explain its failure mode, and finally quantify how quickly local observations correct that mode.
+
+The study is organized around three research questions:
+
+\begin{description}
+    \item[RQ1:] Are metadata-induced graph priors reliably better than metadata-only baselines for day-zero inductive forecasting?
+    \item[RQ2:] Can reliability-gated graph use reduce negative transfer without using target history from the test entity?
+    \item[RQ3:] If graph priors do not improve reliably, is the failure explained by poor graph connectivity or by an error component not represented in metadata?
+    \item[RQ4:] How quickly does a small local support set change the forecasting regime, and does the calibration mechanism persist outside the main dataset?
+\end{description}
+
+Our results support a reliability-aware interpretation. On 1,464 buildings from the Building Data Genome Project 2 (BDG2)~\citep{miller2020bdg2}, LightGBM~\citep{ke2017lightgbm}, metadata multilayer perceptrons (MLPs), and edge-aware GraphSAGE models~\citep{hamilton2017graphsage} are statistically indistinguishable under leave-building-out cold-start evaluation. Under leave-site-out domain shift, the graph prior is worse than the metadata MLP at day zero. However, a validation-selected reliability gate reduces graph negative transfer from 48.3\% to 9.1\% by using message passing only when the train-neighbor structure appears reliable. A single day of local observations then reduces macro-MAE by 46--51\% across protocols, independent of whether the prior model is an MLP or a GNN.
+
+We further show that the graph does not fail because test buildings lack behaviorally similar neighbors. Test-to-train graph edges have mean behavioral correlation 0.500, essentially identical to train-to-train edges at 0.499. However, per-building homophily does not predict GNN improvement. Instead, an oracle bias decomposition shows that 38.4\% of cold-start MAE is attributable to a building-level offset, and this offset is not predictable from metadata (Ridge cross-validated $R^2=-1.709$). Most of its variance is within sites rather than between sites, indicating a genuinely local mismatch.
+
+The paper makes five contributions:
+
+\begin{enumerate}
+    \item \textbf{Reliability-aware cold-start framework.} We formalize building cold-start forecasting as an inductive entity-generalization problem and define a deployment hierarchy that separates day-zero metadata priors, reliability-gated graph use, and few-shot local calibration.
+
+    \item \textbf{Reliability-gated graph prior.} We introduce a validation-selected gate that uses only metadata-graph reliability features available before observing the test entity. The gate applies GraphSAGE to 19.1\% of buildings and reduces negative transfer from 48.3\% to 9.1\%, while maintaining metadata-MLP-level macro-MAE.
+
+    \item \textbf{Controlled graph evaluation.} We show that metadata graph priors do not robustly outperform a metadata-only MLP under strict cold-start evaluation. GraphSAGE is evaluated across five seeds; GAT, GIN, and a three-seed Graph Structure Learning variant are used as supporting architecture checks.
+
+    \item \textbf{Diagnostic explanation.} We combine behavioral homophily, bias decomposition, and an oracle graph-neighbor diagnostic to show that the aggregate graph failure is informational: metadata-neighbor structure does not reliably predict the hidden building offset that drives cold-start error.
+
+    \item \textbf{Deployment evidence.} A subgroup analysis identifies Site~Lamb as the bounded context where graph gains are consistent with operational coupling. Simple residual calibration from one day of local observations removes $\approx\!50\%$ of cold-start error in BDG2, with qualitative validation on IDEAL homes.
+\end{enumerate}
+
+The paper provides a bounded negative result rather than a sweeping one. Metadata-derived graph priors, whether fixed or learned in our tested variants, do not resolve the dominant error mode under strict cold-start protocols because the key barrier is the weak relationship between metadata similarity and building-level residual offsets. The Lamb exception sharpens the scope: it is evidence consistent with campus-level operational coupling, not proof of a causal mechanism. This points to richer proximity signals as the productive direction for future graph construction.
+
+\begin{table}[t]
+\centering
+\caption{Main claims, evidence, and scope. The paper is framed as a diagnostic benchmark for engineering AI deployment rather than as a new graph architecture.}
+\label{tab:claims_scope}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lll}
+\toprule
+Deployment claim & Evidence & Scope \\
+\midrule
+Use metadata models as day-zero default & MLP, LightGBM, and GraphSAGE are statistically similar in P1 & Strict no-history cold-start \\
+Gate graph propagation by reliability & Validation-selected gate reduces NTR from 48.3\% to 9.1\% & Safety-oriented selector, not a new SOTA forecaster \\
+Expect graph gains only under coupling & Site Lamb is the only positive corrected subgroup & Evidence consistent with operational coupling \\
+Prioritize local calibration once data arrive & One-day calibration reduces MAE by 46--51\% & Residual/hourly calibration, not full online adaptation \\
+Treat graph failure as informational & Homophily, bias decomposition, oracle neighbor diagnostic & Static metadata-induced graphs \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,52 @@
+# Raw and processed datasets are not redistributed.
+data/
+
+# Large generated predictions and caches.
+results/tables/*.csv
+results/tables/*.md
+results/tables/predictions_*.csv
+results/tables/valid_predictions_*.csv
+results/tables/*preds_cache*.csv
+results/tables/fewshot_preds_cache_*.csv
+results/tables/ideal_preds_cache_*.csv
+results/tables/metrics_by_building*.csv
+results/tables/*_by_building*.csv
+results/tables/deprecated/
+results/tables/*.npy
+
+# Python artifacts.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# LaTeX build artifacts.
+paper_latex/*.aux
+paper_latex/*.bbl
+paper_latex/*.blg
+paper_latex/*.log
+paper_latex/*.out
+paper_latex/*.spl
+*.synctex.gz
+texput.log
+
+# System/editor artifacts.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local planning notes not part of the public reproducibility package.
+ARTICLE_WRITING_REPORT.md
+DATASET_EXPANSION_STATUS.md
+PAPER_STATUS.md
+PRE_WRITING_CHECKLIST_REVIEW.md
+planning_paper.md
+paper_draft/
+paper_latex/CORE_REVIEW_READINESS.md
+paper_latex/MANUSCRIPT_REVIEW_NOTES.md
+paper_latex/README.md
+results/figures/*.png

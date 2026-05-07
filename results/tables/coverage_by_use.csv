@@ -1,0 +1,17 @@
+primaryspaceusage,total_buildings,retained_15_pct,mean_missingness_pct
+Education,604,559,5.74
+Office,296,280,3.68
+Entertainment/public assembly,203,191,5.07
+Public services,166,152,6.64
+Lodging/residential,149,146,3.12
+Healthcare,27,26,3.38
+Other,26,25,5.36
+Parking,23,22,1.84
+Warehouse/storage,14,14,2.64
+Retail,11,11,1.23
+Manufacturing/industrial,11,11,1.71
+Services,9,9,0.84
+Food sales and service,6,6,0.83
+Technology/science,7,6,11.01
+Religious worship,3,3,2.82
+Utility,4,3,7.23

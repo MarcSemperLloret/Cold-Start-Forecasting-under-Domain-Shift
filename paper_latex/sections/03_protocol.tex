@@ -1,0 +1,101 @@
+\subsection{Learning Problem}
+
+Let $\mathcal{B}=\{b_1,\dots,b_N\}$ denote a set of entities, instantiated here as buildings. For each building $b$, we observe a target series $y_b(t)$, time-varying exogenous covariates $x_b(t)$ such as weather and calendar features, and static metadata $m_b$. Training uses buildings $\mathcal{B}_{train}$, validation uses disjoint buildings $\mathcal{B}_{valid}$, and testing uses unseen buildings $\mathcal{B}_{test}$ with $\mathcal{B}_{train}\cap\mathcal{B}_{test}=\emptyset$. The day-zero objective is to learn
+\begin{equation}
+    f_\theta: (m_b, x_b(t), G_b) \mapsto \hat{y}_b(t)
+\end{equation}
+such that $f_\theta$ generalizes to $b\in\mathcal{B}_{test}$ without observing any $y_b(t)$ from that building. Here $G_b$ is optional: for metadata-only models it is absent, while graph models construct edges from static metadata only.
+
+Few-shot adaptation reveals a short local calibration set $\mathcal{C}_b=\{(t,y_b(t)):t<t_b^{deploy}+N\}$ after deployment. The adapted predictor is
+\begin{equation}
+    f_{\theta,\phi_b}^{(N)}(m_b,x_b(t),G_b,\mathcal{C}_b),
+\end{equation}
+where $\theta$ is fixed and only a lightweight building-specific parameter $\phi_b$ is estimated from $\mathcal{C}_b$. This separates representation learning from local adaptation and prevents few-shot results from becoming a full retraining benchmark.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\linewidth]{fig0_pipeline.pdf}
+\caption{Cold-start forecasting regimes studied in this paper. Metadata and optional metadata graphs provide a day-zero prior. After deployment, a short local observation window enables residual calibration without retraining the global model.}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{BDG2 Dataset}
+
+We use the Building Data Genome Project 2 (BDG2)~\citep{miller2020bdg2}, a public dataset containing hourly meter records for 1,636 non-residential buildings across 19 sites over two years. We retain electricity meters, remove buildings with more than 15\% missing observations, and require valid floor area metadata for target normalization. The resulting clean subset contains 1,464 buildings across 19 sites and 16 primary-use categories.
+
+The target is log-normalized electricity intensity:
+\begin{equation}
+    y_b(t) = \log\left(1 + \frac{\mathrm{kWh}_b(t)}{\mathrm{m}^2_b}\right).
+\end{equation}
+This reduces scale differences across buildings and supports macro-averaged evaluation. Weather features are available per site and include temperature, dew point, wind speed, pressure, cloud coverage, and precipitation. Calendar features include hour, day of week, month, and weekend indicators. Experiments sample timestamps every 12 hours to balance compute cost and temporal coverage. The sampling choice is fixed before test evaluation and is shared by all reported neural models.
+
+\begin{table}[t]
+\centering
+\caption{Dataset and protocol summary. BDG2 is the main benchmark; IDEAL is used only as external validation because its domain and target differ.}
+\label{tab:datasets}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllrrr}
+\toprule
+Dataset & Domain & Target & Protocol & Train & Valid & Test \\
+\midrule
+BDG2 & Commercial/institutional buildings & $\log(1+\mathrm{kWh}/m^2)$ & P1 leave-building-out & 1,024 & 147 & 293 \\
+BDG2 & Commercial/institutional buildings & $\log(1+\mathrm{kWh}/m^2)$ & P2 leave-site-out & 1,066 & 102 & 296 \\
+IDEAL & Residential homes & $\log(1+W)$ & Leave-home-out & 177 & 25 & 52 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{Inductive Protocols}
+
+We evaluate two deployment regimes. Protocol P1 is leave-building-out: train, validation, and test buildings are disjoint, but test buildings may belong to sites represented in training. The split is stratified by site and primary use. It contains 1,024 training buildings, 147 validation buildings, and 293 test buildings. Protocol P2 is leave-site-out: entire sites are held out. The validation site is Eagle and the test sites are Fox, Cockatoo, and Robin, yielding 1,066 training buildings, 102 validation buildings, and 296 test buildings.
+
+\begin{table}[t]
+\centering
+\caption{Main BDG2 protocols.}
+\label{tab:protocols}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+Protocol & Train buildings & Valid buildings & Test buildings & Test sites \\
+\midrule
+P1 leave-building-out & 1,024 & 147 & 293 & 18 \\
+P2 leave-site-out & 1,066 & 102 & 296 & 3 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Models are trained on timestamps before 2016-11-01. Validation uses 2016-11-01 to 2016-12-31. Test evaluation starts on 2017-01-01. Hyperparameters are selected on validation only.
+
+The two protocols are designed to expose different forms of generalization. P1 tests ordinary inductive entity generalization when the held-out building may share a site with training buildings. P2 tests domain shift by withholding entire sites. A method that benefits from metadata similarity under P1 but fails under P2 is therefore learning a prior that does not transfer reliably across deployment domains.
+
+\subsection{Anti-Leakage Constraints}
+
+Cold-start evaluation is meaningful only if test-building consumption is not used before deployment. We therefore fit scalers on training buildings and training timestamps only. Metadata graphs are constructed from static metadata and climate aggregates, never from test-building consumption. In reported GNN runs, message passing into test buildings is restricted to training neighbors, preventing test-to-test transductive exchange. Splits are frozen as CSV files before training.
+
+The reported pipeline is generated from saved artifacts rather than manual table editing. Split files are stored as CSVs, model outputs are saved as per-building prediction tables, and aggregate tables are regenerated from those outputs. Hyperparameters are selected on validation data only. All multi-seed neural results use seeds $\{0,7,42,99,123\}$.
+
+\subsection{Few-Shot Calibration Protocol}
+
+Day-zero evaluation forbids local target history for test buildings. For few-shot evaluation, we reveal only the first $N \in \{1,3,7,30\}$ days of test-building observations after deployment and use them to calibrate predictions for the remaining test period. The calibration window is excluded from the reported error. This simulates a practical deployment in which the model is installed on a new building, runs for a short commissioning period, and is then corrected without retraining the global model.
+
+\subsection{Metric}
+
+The primary metric is macro-MAE, the mean of per-building MAE:
+\begin{equation}
+    \mathrm{macro\text{-}MAE} =
+    \frac{1}{|\mathcal{B}_{test}|}
+    \sum_{b \in \mathcal{B}_{test}}
+    \frac{1}{|\mathcal{T}_b|}
+    \sum_{t \in \mathcal{T}_b}
+    |y_b(t)-\hat{y}_b(t)|.
+\end{equation}
+Macro-averaging prevents large buildings or dense sites from dominating the result. For GNN-vs-MLP comparisons, we also compute per-building relative improvement:
+\begin{equation}
+    \mathrm{RI}_b =
+    \frac{\mathrm{MAE}^{MLP}_b - \mathrm{MAE}^{GNN}_b}
+    {\mathrm{MAE}^{MLP}_b}.
+\end{equation}
+
+Because the target is log-transformed, Appendix~C also reports original-scale intensity MAE obtained by applying the inverse transformation to saved predictions. The primary ranking is unchanged.

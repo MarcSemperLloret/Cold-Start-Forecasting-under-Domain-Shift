@@ -1,0 +1,4 @@
+split,n_buildings,n_sites,n_primary_uses,mean_missingness_pct
+train,1024,18,16,2.078
+valid,147,15,14,1.625
+test,293,18,15,2.131
